@@ -1,0 +1,251 @@
+initiative_id,initiative_name,initiative_type_id,department_id,sponsor_id,priority_id,complexity_id,behavior_profile_id,expected_risk_profile,expected_benefit_score,planned_budget,planned_duration_months,planned_start_date,planned_end_date
+1,Cloud Infrastructure Modernization 1,6,8,19,2,3,7,High Risk,91.44,1343782.0,22,2022-10-22,2024-08-22
+2,Technology Refresh Initiative 2,7,4,21,2,1,3,Low Risk,77.74,202227.0,7,2025-09-15,2026-04-15
+3,Business Process Reengineering Initiative 3,2,7,18,2,2,1,Moderate Risk,98.83,893718.0,17,2023-02-09,2024-07-09
+4,Enterprise Automation Initiative 4,1,5,4,3,4,1,Critical Risk,87.32,12090519.0,28,2023-11-13,2026-03-13
+5,Enterprise Automation Initiative 5,8,2,12,3,3,2,High Risk,79.03,4622143.0,20,2022-04-22,2023-12-22
+6,Business Process Reengineering Initiative 6,8,1,8,2,2,3,Moderate Risk,93.29,347441.0,13,2025-04-30,2026-05-30
+7,Revenue Growth Acceleration Initiative 7,9,2,21,2,3,2,High Risk,91.48,1958231.0,22,2024-07-18,2026-05-18
+8,Product Innovation Acceleration 8,6,1,4,2,3,6,High Risk,64.58,1029449.0,21,2023-11-02,2025-08-02
+9,Intelligent Service Management Platform 9,6,5,3,2,3,4,High Risk,72.16,1316789.0,23,2024-04-18,2026-03-18
+10,Revenue Intelligence Platform 10,9,1,6,2,1,2,Low Risk,62.33,161841.0,7,2023-08-20,2024-03-20
+11,Technology Refresh Initiative 11,10,6,11,2,2,5,Moderate Risk,92.56,344710.0,15,2024-01-08,2025-04-08
+12,Strategic Cost Optimization Program 12,5,6,5,1,1,1,Low Risk,80.04,131277.0,11,2024-11-20,2025-10-20
+13,Next Generation Analytics Platform 13,7,6,16,2,1,3,Low Risk,63.51,83242.0,8,2022-12-15,2023-08-15
+14,Customer Retention Enhancement Program 14,3,7,25,3,1,8,Low Risk,91.15,122362.0,9,2024-10-18,2025-07-18
+15,Service Excellence Initiative 15,2,4,18,2,3,2,High Risk,72.24,1317014.0,18,2023-10-15,2025-04-15
+16,Enterprise Automation Initiative 16,8,6,11,1,3,7,High Risk,85.09,1809453.0,18,2025-01-12,2026-07-12
+17,Global Procurement Efficiency Initiative 17,2,4,5,2,3,1,High Risk,65.78,4029951.0,20,2025-02-22,2026-10-22
+18,Revenue Intelligence Platform 18,6,4,9,2,1,1,Low Risk,83.64,115972.0,8,2025-09-12,2026-05-12
+19,Cloud Infrastructure Modernization 19,3,4,17,3,1,4,Low Risk,97.51,143421.0,11,2022-04-05,2023-03-05
+20,Operational Excellence Program 20,6,7,11,2,3,2,High Risk,60.86,2962827.0,24,2023-04-30,2025-04-30
+21,Digital Service Delivery Program 21,7,6,3,3,3,1,High Risk,86.38,2208717.0,21,2023-04-06,2025-01-06
+22,Revenue Intelligence Platform 22,3,2,1,3,3,1,High Risk,82.19,2124935.0,22,2025-08-30,2027-06-30
+23,Strategic Portfolio Optimization 23,7,3,16,3,2,6,Moderate Risk,70.24,972408.0,14,2022-10-23,2023-12-23
+24,Revenue Intelligence Platform 24,10,2,23,1,4,1,Critical Risk,89.94,15301142.0,27,2023-09-28,2025-12-28
+25,Technology Refresh Initiative 25,4,6,11,3,4,4,Critical Risk,63.78,14390905.0,28,2022-02-02,2024-06-02
+26,Enterprise Customer Experience Transformation 26,2,1,21,2,3,8,High Risk,66.13,2494630.0,24,2022-12-18,2024-12-18
+27,Next Generation Analytics Platform 27,10,7,9,2,1,7,Low Risk,80.03,58956.0,7,2023-02-14,2023-09-14
+28,Enterprise Customer Experience Transformation 28,7,8,4,1,1,2,Low Risk,80.25,244365.0,7,2022-07-12,2023-02-12
+29,Enterprise Risk Transformation 29,1,6,21,2,3,1,High Risk,64.95,4457257.0,23,2022-02-06,2024-01-06
+30,Product Innovation Acceleration 30,7,3,24,2,4,2,Critical Risk,71.46,7621155.0,25,2023-12-15,2026-01-15
+31,Digital Service Delivery Program 31,8,2,19,1,4,4,Critical Risk,98.65,7964168.0,32,2025-05-12,2028-01-12
+32,Intelligent Service Management Platform 32,8,7,1,3,3,6,High Risk,64.37,2676457.0,21,2023-11-14,2025-08-14
+33,Business Process Reengineering Initiative 33,10,7,19,3,3,2,High Risk,76.5,2336976.0,21,2025-01-22,2026-10-22
+34,AI Assisted Operations Initiative 34,5,5,7,2,2,5,Moderate Risk,69.47,702330.0,18,2025-06-20,2026-12-20
+35,Digital Claims Transformation 35,4,2,5,3,3,1,High Risk,72.41,4526529.0,18,2023-11-26,2025-05-26
+36,Digital Claims Transformation 36,2,4,3,3,1,1,Low Risk,60.85,214932.0,7,2023-02-20,2023-09-20
+37,Strategic Cost Optimization Program 37,9,4,21,1,1,1,Low Risk,80.18,135851.0,10,2024-01-24,2024-11-24
+38,Integrated Planning Platform 38,3,2,7,3,4,1,Critical Risk,82.85,11359821.0,30,2022-09-22,2025-03-22
+39,Digital Service Delivery Program 39,1,7,3,1,2,3,Moderate Risk,96.99,944363.0,15,2025-07-28,2026-10-28
+40,Next Generation Analytics Platform 40,9,5,20,3,1,8,Low Risk,85.7,60392.0,7,2025-12-01,2026-07-01
+41,Digital Workforce Enablement 41,9,4,20,1,3,4,High Risk,85.58,2292333.0,21,2025-11-12,2027-08-12
+42,Business Process Reengineering Initiative 42,3,3,10,1,2,4,Moderate Risk,74.66,538817.0,13,2023-09-01,2024-10-01
+43,Strategic Portfolio Optimization 43,7,8,22,2,2,5,Moderate Risk,73.13,426584.0,14,2025-03-03,2026-05-03
+44,Operational Excellence Program 44,6,7,16,3,2,5,Moderate Risk,71.53,610682.0,13,2025-03-20,2026-04-20
+45,Digital Service Delivery Program 45,10,5,16,2,3,5,High Risk,89.03,3013219.0,24,2025-09-03,2027-09-03
+46,Strategic Vendor Consolidation Program 46,9,4,15,3,1,1,Low Risk,91.3,69019.0,12,2025-10-31,2026-10-31
+47,Cloud Infrastructure Modernization 47,6,5,5,3,3,2,High Risk,82.6,3887426.0,22,2022-03-15,2024-01-15
+48,Service Excellence Initiative 48,8,5,13,2,3,4,High Risk,83.98,1685165.0,23,2025-01-20,2026-12-20
+49,Intelligent Service Management Platform 49,8,4,24,1,4,1,Critical Risk,86.85,19424503.0,25,2023-12-14,2026-01-14
+50,Technology Refresh Initiative 50,4,5,8,3,2,6,Moderate Risk,66.3,830741.0,16,2023-01-30,2024-05-30
+51,Enterprise Risk Transformation 51,2,5,24,3,1,3,Low Risk,91.21,197498.0,8,2022-07-06,2023-03-06
+52,Digital Workforce Enablement 52,10,4,3,2,2,8,Moderate Risk,94.02,952104.0,12,2024-11-13,2025-11-13
+53,Enterprise Customer Experience Transformation 53,1,4,19,1,3,4,High Risk,71.81,1129514.0,22,2024-03-05,2026-01-05
+54,Customer Journey Modernization 54,8,5,3,2,2,2,Moderate Risk,99.88,869049.0,15,2025-09-02,2026-12-02
+55,Revenue Intelligence Platform 55,1,6,4,2,4,6,Critical Risk,63.62,5864381.0,25,2024-08-29,2026-09-29
+56,Digital Workforce Enablement 56,8,7,5,1,4,2,Critical Risk,96.43,18002500.0,29,2022-07-28,2024-12-28
+57,Business Process Reengineering Initiative 57,10,7,25,1,3,1,High Risk,93.98,1625302.0,18,2025-04-12,2026-10-12
+58,Digital Workforce Enablement 58,7,7,21,3,1,8,Low Risk,61.61,97710.0,6,2025-02-01,2025-08-01
+59,Business Process Reengineering Initiative 59,1,7,12,1,2,4,Moderate Risk,89.38,654879.0,17,2024-03-11,2025-08-11
+60,Customer Journey Modernization 60,7,5,2,2,1,5,Low Risk,84.65,81042.0,9,2025-12-02,2026-09-02
+61,Cloud Infrastructure Modernization 61,8,2,10,3,1,5,Low Risk,78.34,132312.0,7,2023-06-26,2024-01-26
+62,Supply Network Optimization Program 62,10,5,8,2,3,4,High Risk,83.12,4920108.0,21,2022-07-31,2024-04-30
+63,Product Innovation Acceleration 63,7,4,23,2,3,8,High Risk,64.77,1631691.0,19,2023-11-06,2025-06-06
+64,Technology Refresh Initiative 64,7,4,16,2,1,2,Low Risk,76.47,144833.0,10,2023-09-17,2024-07-17
+65,Global Procurement Efficiency Initiative 65,3,4,12,2,2,4,Moderate Risk,69.02,701180.0,14,2025-09-05,2026-11-05
+66,Digital Claims Transformation 66,7,5,8,2,3,5,High Risk,91.5,2896530.0,21,2024-08-04,2026-05-04
+67,Product Innovation Acceleration 67,9,6,14,2,2,4,Moderate Risk,96.84,644782.0,14,2025-11-05,2027-01-05
+68,Product Innovation Acceleration 68,9,4,13,2,2,6,Moderate Risk,64.63,914802.0,13,2023-04-05,2024-05-05
+69,Cybersecurity Resilience Program 69,5,2,19,3,1,1,Low Risk,89.71,65528.0,7,2024-04-05,2024-11-05
+70,Enterprise Risk Transformation 70,2,2,16,3,1,7,Low Risk,64.79,112778.0,8,2023-06-28,2024-02-28
+71,Next Generation Analytics Platform 71,8,6,4,3,2,8,Moderate Risk,75.51,587184.0,17,2023-09-12,2025-02-12
+72,Enterprise Automation Initiative 72,2,6,5,1,3,2,High Risk,93.45,3821625.0,23,2024-02-06,2026-01-06
+73,Revenue Growth Acceleration Initiative 73,6,4,22,2,4,6,Critical Risk,63.2,21032610.0,36,2024-08-08,2027-08-08
+74,Next Generation Analytics Platform 74,2,2,23,2,3,4,High Risk,61.79,2570290.0,24,2022-08-08,2024-08-08
+75,Enterprise Automation Initiative 75,1,1,7,2,2,4,Moderate Risk,93.74,996707.0,16,2024-11-21,2026-03-21
+76,Business Process Reengineering Initiative 76,1,6,10,2,3,5,High Risk,81.58,1974669.0,23,2025-01-18,2026-12-18
+77,Digital Workforce Enablement 77,4,5,11,3,2,4,Moderate Risk,83.48,648511.0,17,2024-10-03,2026-03-03
+78,Product Innovation Acceleration 78,2,1,10,2,4,4,Critical Risk,96.69,23191044.0,35,2024-02-15,2027-01-15
+79,Enterprise Customer Experience Transformation 79,7,8,18,1,3,2,High Risk,72.3,2265872.0,19,2023-01-14,2024-08-14
+80,Product Innovation Acceleration 80,7,6,25,1,3,2,High Risk,84.81,2792829.0,19,2024-10-23,2026-05-23
+81,Strategic Portfolio Optimization 81,7,7,12,3,2,8,Moderate Risk,64.56,636309.0,17,2023-02-20,2024-07-20
+82,Market Expansion Strategy 82,10,1,25,2,3,4,High Risk,71.53,4467205.0,24,2024-08-12,2026-08-12
+83,Global Procurement Efficiency Initiative 83,6,7,25,2,3,2,High Risk,99.42,1018850.0,18,2023-03-11,2024-09-11
+84,Intelligent Service Management Platform 84,1,2,14,3,2,3,Moderate Risk,92.08,617274.0,12,2025-03-04,2026-03-04
+85,Global Procurement Efficiency Initiative 85,4,1,24,3,4,1,Critical Risk,88.53,6101073.0,28,2025-10-23,2028-02-23
+86,Data Governance Modernization 86,1,8,6,3,3,5,High Risk,84.88,3701222.0,20,2025-03-15,2026-11-15
+87,Enterprise Customer Experience Transformation 87,8,4,18,1,4,4,Critical Risk,86.86,10259546.0,32,2024-02-14,2026-10-14
+88,Service Excellence Initiative 88,3,6,15,3,2,2,Moderate Risk,75.88,921726.0,17,2025-05-30,2026-10-30
+89,Cybersecurity Resilience Program 89,5,6,11,3,2,1,Moderate Risk,99.95,759492.0,12,2024-09-12,2025-09-12
+90,Strategic Vendor Consolidation Program 90,10,7,18,2,2,1,Moderate Risk,83.81,855573.0,12,2024-04-19,2025-04-19
+91,Cybersecurity Resilience Program 91,1,1,9,3,2,4,Moderate Risk,60.71,508049.0,12,2022-05-31,2023-05-31
+92,Integrated Planning Platform 92,10,8,19,2,2,2,Moderate Risk,81.63,401484.0,15,2023-09-06,2024-12-06
+93,Service Excellence Initiative 93,4,5,25,3,2,2,Moderate Risk,83.63,670352.0,14,2025-07-24,2026-09-24
+94,Strategic Vendor Consolidation Program 94,2,3,22,2,3,2,High Risk,71.33,3969271.0,20,2023-04-16,2024-12-16
+95,Enterprise Automation Initiative 95,10,8,15,3,3,6,High Risk,92.59,3539631.0,21,2025-06-11,2027-03-11
+96,Next Generation Analytics Platform 96,2,4,17,3,4,1,Critical Risk,98.21,18491949.0,26,2024-03-31,2026-05-31
+97,Digital Service Delivery Program 97,3,1,2,2,2,1,Moderate Risk,62.62,953517.0,18,2024-12-15,2026-06-15
+98,Digital Workforce Enablement 98,2,6,10,2,2,2,Moderate Risk,62.42,434549.0,12,2022-03-16,2023-03-16
+99,Market Expansion Strategy 99,2,1,8,2,3,2,High Risk,94.51,2962048.0,20,2022-12-03,2024-08-03
+100,Market Expansion Strategy 100,5,5,20,2,1,4,Low Risk,93.65,72414.0,6,2023-05-02,2023-11-02
+101,Strategic Cost Optimization Program 101,4,2,19,2,2,2,Moderate Risk,97.22,935630.0,15,2025-06-14,2026-09-14
+102,Business Process Reengineering Initiative 102,1,3,4,2,1,5,Low Risk,96.75,116147.0,7,2022-08-08,2023-03-08
+103,Business Process Reengineering Initiative 103,5,2,3,1,1,1,Low Risk,83.61,80711.0,6,2024-10-28,2025-04-28
+104,Customer Retention Enhancement Program 104,2,8,20,1,3,7,High Risk,94.22,3276848.0,21,2024-06-22,2026-03-22
+105,Revenue Intelligence Platform 105,1,3,19,3,2,4,Moderate Risk,72.74,976196.0,16,2025-08-20,2026-12-20
+106,Intelligent Service Management Platform 106,4,7,2,2,3,2,High Risk,61.19,4252637.0,21,2023-08-28,2025-05-28
+107,Enterprise Risk Transformation 107,4,6,21,1,2,1,Moderate Risk,95.6,744367.0,17,2025-05-19,2026-10-19
+108,Global Procurement Efficiency Initiative 108,2,7,13,1,3,1,High Risk,99.67,2268612.0,22,2024-10-08,2026-08-08
+109,Digital Service Delivery Program 109,6,8,3,1,1,8,Low Risk,81.45,165561.0,10,2023-07-21,2024-05-21
+110,Digital Service Delivery Program 110,3,3,17,2,3,1,High Risk,93.45,4521521.0,21,2024-05-18,2026-02-18
+111,Supply Network Optimization Program 111,7,5,5,2,1,2,Low Risk,75.85,219478.0,12,2025-05-09,2026-05-09
+112,Enterprise Risk Transformation 112,10,2,11,2,3,4,High Risk,80.58,3214163.0,19,2025-01-12,2026-08-12
+113,Cloud Infrastructure Modernization 113,8,8,17,3,1,4,Low Risk,87.3,135601.0,8,2025-10-03,2026-06-03
+114,Service Excellence Initiative 114,9,8,23,3,1,1,Low Risk,68.49,129001.0,10,2022-10-19,2023-08-19
+115,Product Innovation Acceleration 115,1,6,17,2,2,7,Moderate Risk,91.32,734415.0,14,2023-08-26,2024-10-26
+116,Digital Workforce Enablement 116,8,5,3,1,3,8,High Risk,68.18,3924543.0,22,2025-06-17,2027-04-17
+117,Enterprise Risk Transformation 117,10,8,16,1,3,8,High Risk,72.77,4952089.0,20,2025-03-21,2026-11-21
+118,Digital Claims Transformation 118,10,5,12,2,3,3,High Risk,67.87,2578519.0,18,2024-05-28,2025-11-28
+119,Strategic Cost Optimization Program 119,1,3,1,2,2,1,Moderate Risk,69.74,499194.0,13,2023-03-26,2024-04-26
+120,Enterprise Automation Initiative 120,3,8,5,3,1,7,Low Risk,80.88,240979.0,8,2023-02-11,2023-10-11
+121,Strategic Portfolio Optimization 121,3,6,17,2,2,1,Moderate Risk,64.43,256436.0,15,2022-05-12,2023-08-12
+122,Technology Refresh Initiative 122,10,1,25,2,2,6,Moderate Risk,99.29,621629.0,14,2025-07-03,2026-09-03
+123,Operational Excellence Program 123,5,1,21,1,4,1,Critical Risk,84.67,23825594.0,27,2022-11-21,2025-02-21
+124,Digital Service Delivery Program 124,9,3,15,1,2,2,Moderate Risk,89.41,884347.0,15,2022-08-23,2023-11-23
+125,Technology Refresh Initiative 125,1,2,16,2,2,3,Moderate Risk,64.83,333245.0,17,2022-02-14,2023-07-14
+126,Business Process Reengineering Initiative 126,2,6,11,1,4,2,Critical Risk,77.99,23830777.0,26,2025-05-20,2027-07-20
+127,Cybersecurity Resilience Program 127,6,5,18,2,2,7,Moderate Risk,69.79,680730.0,18,2024-12-26,2026-06-26
+128,Next Generation Analytics Platform 128,6,3,13,3,1,7,Low Risk,81.19,99681.0,6,2025-02-08,2025-08-08
+129,Strategic Portfolio Optimization 129,1,4,21,2,2,1,Moderate Risk,66.54,519788.0,12,2022-09-24,2023-09-24
+130,Data Governance Modernization 130,2,2,23,2,3,2,High Risk,72.86,4812822.0,24,2022-02-13,2024-02-13
+131,Strategic Vendor Consolidation Program 131,9,8,4,2,3,3,High Risk,89.66,3114525.0,21,2024-08-22,2026-05-22
+132,Operational Excellence Program 132,1,8,9,1,2,8,Moderate Risk,91.78,863730.0,16,2023-05-14,2024-09-14
+133,Service Excellence Initiative 133,6,4,8,3,3,6,High Risk,60.09,4309320.0,19,2022-11-04,2024-06-04
+134,Technology Refresh Initiative 134,2,4,4,2,4,1,Critical Risk,85.29,17780272.0,29,2023-11-01,2026-04-01
+135,Customer Retention Enhancement Program 135,4,6,17,3,2,2,Moderate Risk,78.91,560452.0,17,2024-11-16,2026-04-16
+136,Revenue Intelligence Platform 136,9,5,2,2,4,1,Critical Risk,77.99,16993907.0,25,2024-09-17,2026-10-17
+137,Intelligent Service Management Platform 137,2,3,10,2,4,8,Critical Risk,74.65,14057351.0,30,2025-01-01,2027-07-01
+138,Digital Claims Transformation 138,6,6,23,2,3,4,High Risk,76.77,4790142.0,19,2024-11-16,2026-06-16
+139,Digital Service Delivery Program 139,9,1,9,2,3,3,High Risk,86.22,2857471.0,21,2023-01-13,2024-10-13
+140,Revenue Growth Acceleration Initiative 140,8,8,22,1,3,2,High Risk,69.87,3669959.0,23,2022-10-16,2024-09-16
+141,AI Assisted Operations Initiative 141,3,6,23,1,3,2,High Risk,68.1,4063569.0,18,2023-02-14,2024-08-14
+142,Customer Journey Modernization 142,3,3,16,2,2,8,Moderate Risk,72.82,932745.0,16,2024-06-09,2025-10-09
+143,Market Expansion Strategy 143,8,8,25,2,4,5,Critical Risk,77.76,15889500.0,24,2024-02-27,2026-02-27
+144,Enterprise Risk Transformation 144,5,4,16,3,4,2,Critical Risk,73.36,17204548.0,35,2024-03-06,2027-02-06
+145,Revenue Intelligence Platform 145,1,6,25,3,2,8,Moderate Risk,90.5,487033.0,17,2025-09-28,2027-02-28
+146,Intelligent Service Management Platform 146,3,3,7,2,2,2,Moderate Risk,83.44,823500.0,16,2024-07-30,2025-11-30
+147,Strategic Vendor Consolidation Program 147,4,1,1,2,2,6,Moderate Risk,91.9,468028.0,18,2024-04-13,2025-10-13
+148,Digital Service Delivery Program 148,4,4,25,1,3,6,High Risk,67.7,2344519.0,22,2022-06-18,2024-04-18
+149,Revenue Intelligence Platform 149,7,1,24,2,1,4,Low Risk,91.63,225546.0,12,2023-02-27,2024-02-27
+150,Enterprise Risk Transformation 150,9,5,5,3,2,5,Moderate Risk,76.94,353498.0,15,2022-06-13,2023-09-13
+151,Revenue Intelligence Platform 151,1,8,1,2,3,5,High Risk,63.81,4185896.0,22,2022-01-02,2023-11-02
+152,Strategic Vendor Consolidation Program 152,5,2,2,3,3,2,High Risk,86.89,3065837.0,20,2023-11-05,2025-07-05
+153,Market Expansion Strategy 153,4,3,6,3,2,6,Moderate Risk,92.06,929576.0,17,2025-09-29,2027-02-28
+154,Service Excellence Initiative 154,1,3,4,3,2,1,Moderate Risk,81.35,811615.0,15,2025-07-07,2026-10-07
+155,Technology Refresh Initiative 155,1,1,9,1,1,1,Low Risk,92.93,67364.0,9,2025-05-27,2026-02-27
+156,Operational Excellence Program 156,6,4,21,1,1,7,Low Risk,63.71,180451.0,7,2025-04-16,2025-11-16
+157,Product Innovation Acceleration 157,6,7,18,2,2,2,Moderate Risk,74.72,495468.0,17,2022-10-22,2024-03-22
+158,Customer Journey Modernization 158,1,3,5,2,2,6,Moderate Risk,67.01,598509.0,18,2022-06-23,2023-12-23
+159,Intelligent Service Management Platform 159,2,4,23,2,3,8,High Risk,95.0,4414821.0,18,2025-12-13,2027-06-13
+160,Enterprise Automation Initiative 160,7,8,8,3,4,1,Critical Risk,89.39,12858363.0,32,2022-11-19,2025-07-19
+161,Enterprise Customer Experience Transformation 161,6,1,24,2,3,6,High Risk,79.45,2484138.0,22,2023-11-09,2025-09-09
+162,Cybersecurity Resilience Program 162,6,2,10,2,2,6,Moderate Risk,70.83,701168.0,12,2025-04-21,2026-04-21
+163,Global Procurement Efficiency Initiative 163,4,1,1,2,2,4,Moderate Risk,95.78,729532.0,16,2025-05-17,2026-09-17
+164,Global Operations Transformation 164,5,7,24,1,3,7,High Risk,62.38,1849108.0,18,2023-11-18,2025-05-18
+165,Workforce Productivity Transformation 165,9,1,11,2,2,1,Moderate Risk,76.91,475873.0,16,2022-02-09,2023-06-09
+166,Cybersecurity Resilience Program 166,4,2,2,1,1,7,Low Risk,74.29,91397.0,7,2023-04-13,2023-11-13
+167,Service Excellence Initiative 167,7,1,19,2,2,2,Moderate Risk,64.61,850842.0,18,2022-02-17,2023-08-17
+168,Digital Service Delivery Program 168,9,6,14,1,3,7,High Risk,99.87,1429611.0,24,2025-01-06,2027-01-06
+169,Digital Claims Transformation 169,10,7,24,2,1,2,Low Risk,99.15,143680.0,12,2022-05-07,2023-05-07
+170,Global Operations Transformation 170,4,7,15,2,2,8,Moderate Risk,65.12,377755.0,18,2023-07-10,2025-01-10
+171,Digital Claims Transformation 171,6,3,17,1,2,1,Moderate Risk,77.26,848894.0,18,2022-02-15,2023-08-15
+172,Technology Refresh Initiative 172,4,3,12,3,3,8,High Risk,82.72,2634677.0,23,2023-07-26,2025-06-26
+173,Cybersecurity Resilience Program 173,1,4,14,2,2,4,Moderate Risk,66.64,527363.0,14,2025-11-17,2027-01-17
+174,Customer Journey Modernization 174,8,5,7,2,3,2,High Risk,93.07,1378559.0,23,2024-04-01,2026-03-01
+175,Strategic Portfolio Optimization 175,9,4,3,2,4,5,Critical Risk,83.16,24846714.0,24,2024-08-16,2026-08-16
+176,Cloud Infrastructure Modernization 176,1,3,19,1,1,5,Low Risk,94.09,234780.0,12,2024-04-01,2025-04-01
+177,Next Generation Analytics Platform 177,9,8,25,2,2,1,Moderate Risk,82.6,675858.0,17,2025-09-28,2027-02-28
+178,Workforce Productivity Transformation 178,6,2,25,1,2,6,Moderate Risk,98.54,529795.0,13,2023-12-27,2025-01-27
+179,Data Governance Modernization 179,2,1,10,1,4,4,Critical Risk,79.27,24243145.0,35,2024-04-26,2027-03-26
+180,Strategic Portfolio Optimization 180,4,2,11,3,3,4,High Risk,64.74,4243851.0,24,2023-09-13,2025-09-13
+181,Integrated Planning Platform 181,1,1,24,3,3,2,High Risk,78.55,3824407.0,20,2024-12-02,2026-08-02
+182,Technology Refresh Initiative 182,7,2,2,1,3,5,High Risk,78.47,3081829.0,18,2023-07-05,2025-01-05
+183,Cybersecurity Resilience Program 183,2,1,13,2,2,1,Moderate Risk,76.2,680671.0,13,2023-12-20,2025-01-20
+184,Revenue Intelligence Platform 184,9,8,16,3,3,1,High Risk,77.16,4789279.0,22,2024-08-09,2026-06-09
+185,Strategic Portfolio Optimization 185,7,1,6,1,2,4,Moderate Risk,72.07,527007.0,18,2023-11-30,2025-05-30
+186,Service Excellence Initiative 186,2,3,2,1,4,8,Critical Risk,93.39,19115940.0,33,2025-05-07,2028-02-07
+187,Data Governance Modernization 187,8,4,25,2,1,8,Low Risk,98.75,224247.0,9,2024-10-30,2025-07-30
+188,Strategic Vendor Consolidation Program 188,1,6,22,1,2,2,Moderate Risk,88.31,297337.0,13,2025-11-08,2026-12-08
+189,Digital Service Delivery Program 189,10,7,8,3,3,6,High Risk,81.74,2447848.0,24,2024-07-03,2026-07-03
+190,Customer Retention Enhancement Program 190,5,7,10,3,4,5,Critical Risk,74.46,15913513.0,33,2023-12-07,2026-09-07
+191,Customer Retention Enhancement Program 191,2,8,21,1,2,1,Moderate Risk,61.41,676153.0,17,2024-11-23,2026-04-23
+192,Data Governance Modernization 192,6,6,24,2,1,8,Low Risk,99.09,172444.0,11,2022-11-16,2023-10-16
+193,Strategic Vendor Consolidation Program 193,2,5,10,1,2,1,Moderate Risk,81.49,949689.0,12,2022-08-05,2023-08-05
+194,Intelligent Service Management Platform 194,9,5,24,2,3,6,High Risk,73.92,4649795.0,24,2024-06-20,2026-06-20
+195,Data Governance Modernization 195,4,7,4,2,1,3,Low Risk,67.31,174184.0,12,2025-05-25,2026-05-25
+196,Global Operations Transformation 196,3,7,19,2,2,5,Moderate Risk,66.75,655357.0,13,2023-09-27,2024-10-27
+197,Product Innovation Acceleration 197,1,5,24,1,4,1,Critical Risk,99.79,16776885.0,30,2024-02-15,2026-08-15
+198,Customer Journey Modernization 198,6,2,6,2,2,3,Moderate Risk,85.5,577500.0,18,2022-04-08,2023-10-08
+199,Enterprise Automation Initiative 199,8,1,21,3,1,4,Low Risk,85.93,148875.0,12,2023-02-17,2024-02-17
+200,Technology Refresh Initiative 200,7,3,9,2,3,4,High Risk,86.5,4288854.0,19,2025-06-04,2027-01-04
+201,Global Operations Transformation 201,4,5,2,3,3,3,High Risk,78.39,3396275.0,20,2024-07-07,2026-03-07
+202,Data Governance Modernization 202,7,1,19,2,2,1,Moderate Risk,95.79,802429.0,14,2022-10-17,2023-12-17
+203,Strategic Vendor Consolidation Program 203,4,3,9,1,2,8,Moderate Risk,95.31,851823.0,13,2023-02-17,2024-03-17
+204,Technology Refresh Initiative 204,5,7,4,2,3,1,High Risk,70.94,3117565.0,23,2023-06-07,2025-05-07
+205,Cloud Infrastructure Modernization 205,5,4,7,1,2,4,Moderate Risk,89.92,871952.0,16,2022-08-06,2023-12-06
+206,Cybersecurity Resilience Program 206,4,2,5,2,3,6,High Risk,78.7,4128844.0,19,2022-12-18,2024-07-18
+207,AI Assisted Operations Initiative 207,4,2,1,2,2,6,Moderate Risk,72.12,381015.0,14,2022-09-25,2023-11-25
+208,Cybersecurity Resilience Program 208,5,6,17,2,2,6,Moderate Risk,94.69,579116.0,12,2025-09-19,2026-09-19
+209,Technology Refresh Initiative 209,4,4,20,2,4,7,Critical Risk,60.63,21647747.0,35,2024-01-07,2026-12-07
+210,Customer Journey Modernization 210,6,6,21,2,2,3,Moderate Risk,64.35,310865.0,15,2024-04-09,2025-07-09
+211,Integrated Planning Platform 211,2,8,5,3,2,6,Moderate Risk,76.07,827908.0,18,2024-09-02,2026-03-02
+212,Revenue Intelligence Platform 212,6,5,8,2,2,8,Moderate Risk,66.79,485760.0,15,2023-05-19,2024-08-19
+213,Digital Workforce Enablement 213,1,6,17,1,1,8,Low Risk,67.02,203110.0,8,2022-03-28,2022-11-28
+214,AI Assisted Operations Initiative 214,7,8,21,2,3,8,High Risk,69.41,1767684.0,23,2022-07-24,2024-06-24
+215,Market Expansion Strategy 215,7,3,20,3,2,2,Moderate Risk,90.87,254009.0,15,2025-12-10,2027-03-10
+216,Digital Claims Transformation 216,6,3,25,3,2,2,Moderate Risk,61.55,831843.0,16,2022-01-07,2023-05-07
+217,Data Governance Modernization 217,4,6,4,2,2,6,Moderate Risk,67.55,825714.0,12,2022-07-24,2023-07-24
+218,Product Innovation Acceleration 218,7,6,18,2,1,4,Low Risk,99.32,124308.0,11,2025-06-12,2026-05-12
+219,Enterprise Risk Transformation 219,1,7,25,2,2,8,Moderate Risk,78.73,303647.0,13,2025-12-20,2027-01-20
+220,Strategic Vendor Consolidation Program 220,8,2,23,1,2,4,Moderate Risk,92.11,323340.0,13,2023-02-27,2024-03-27
+221,Strategic Portfolio Optimization 221,6,4,24,2,2,2,Moderate Risk,93.87,456730.0,12,2022-02-04,2023-02-04
+222,Customer Retention Enhancement Program 222,8,2,6,1,2,1,Moderate Risk,96.7,418517.0,17,2024-07-22,2025-12-22
+223,Integrated Planning Platform 223,6,3,3,3,4,2,Critical Risk,90.4,15460508.0,24,2025-06-07,2027-06-07
+224,Revenue Intelligence Platform 224,5,1,22,3,1,8,Low Risk,81.1,173783.0,6,2024-11-29,2025-05-29
+225,Digital Service Delivery Program 225,10,2,8,3,3,5,High Risk,80.21,3483821.0,20,2023-09-11,2025-05-11
+226,Technology Refresh Initiative 226,3,7,19,2,3,6,High Risk,87.12,3011499.0,24,2025-08-26,2027-08-26
+227,Enterprise Risk Transformation 227,9,8,4,1,2,6,Moderate Risk,74.08,590343.0,18,2022-01-12,2023-07-12
+228,Digital Claims Transformation 228,5,5,22,2,3,8,High Risk,71.36,4936741.0,19,2022-05-17,2023-12-17
+229,Next Generation Analytics Platform 229,3,7,6,2,3,8,High Risk,84.25,2920214.0,24,2025-02-12,2027-02-12
+230,Service Excellence Initiative 230,8,3,15,3,3,1,High Risk,79.82,2347426.0,21,2022-11-18,2024-08-18
+231,Data Governance Modernization 231,5,8,22,2,1,7,Low Risk,89.99,200083.0,6,2025-05-13,2025-11-13
+232,AI Assisted Operations Initiative 232,3,5,14,3,2,5,Moderate Risk,91.17,288160.0,17,2025-07-17,2026-12-17
+233,Enterprise Risk Transformation 233,2,6,10,2,2,1,Moderate Risk,81.26,505295.0,18,2023-10-09,2025-04-09
+234,Enterprise Customer Experience Transformation 234,9,7,21,2,2,4,Moderate Risk,73.98,807996.0,14,2022-10-22,2023-12-22
+235,Service Excellence Initiative 235,9,3,21,1,3,8,High Risk,68.47,1678447.0,24,2024-09-16,2026-09-16
+236,Cloud Infrastructure Modernization 236,1,1,4,1,1,1,Low Risk,93.09,83826.0,6,2025-12-16,2026-06-16
+237,Intelligent Service Management Platform 237,5,5,24,3,3,4,High Risk,77.9,2637327.0,24,2023-03-25,2025-03-25
+238,Technology Refresh Initiative 238,3,4,4,2,2,1,Moderate Risk,69.85,784562.0,14,2025-03-08,2026-05-08
+239,Cloud Infrastructure Modernization 239,9,7,6,2,3,5,High Risk,68.66,3583358.0,23,2025-07-10,2027-06-10
+240,Supply Network Optimization Program 240,3,3,14,3,3,2,High Risk,84.87,2230661.0,24,2024-04-10,2026-04-10
+241,Strategic Cost Optimization Program 241,6,6,16,2,3,1,High Risk,77.87,2309772.0,22,2024-06-20,2026-04-20
+242,Global Operations Transformation 242,8,7,6,1,2,2,Moderate Risk,93.19,305552.0,14,2023-10-06,2024-12-06
+243,Business Process Reengineering Initiative 243,8,8,24,3,2,4,Moderate Risk,81.15,655376.0,15,2022-05-01,2023-08-01
+244,Strategic Cost Optimization Program 244,5,5,24,2,3,1,High Risk,79.74,2967250.0,20,2024-01-23,2025-09-23
+245,Workforce Productivity Transformation 245,2,1,15,3,2,4,Moderate Risk,77.28,691726.0,13,2023-09-14,2024-10-14
+246,Revenue Intelligence Platform 246,2,1,24,2,3,1,High Risk,66.69,1002272.0,19,2024-04-12,2025-11-12
+247,Customer Journey Modernization 247,2,2,7,2,3,4,High Risk,80.01,2232257.0,20,2023-02-27,2024-10-27
+248,Enterprise Risk Transformation 248,3,3,7,3,3,8,High Risk,70.51,4623167.0,23,2022-11-23,2024-10-23
+249,Intelligent Service Management Platform 249,8,7,11,3,3,8,High Risk,68.15,1437413.0,21,2023-05-13,2025-02-13
+250,Supply Network Optimization Program 250,10,4,25,3,2,2,Moderate Risk,96.24,949700.0,18,2023-10-05,2025-04-05

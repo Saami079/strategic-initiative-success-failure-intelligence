@@ -1,0 +1,9 @@
+behavior_profile_id,profile_name,health_trend,risk_trend,budget_trend,delay_trend
+1,Stable Performer,Improving,Stable,Stable,Stable
+2,Slow Deterioration,Declining,Increasing,Stable,Increasing
+3,Budget Explosion,Declining,Increasing,Escalating,Increasing
+4,Execution Drift,Declining,Stable,Stable,Escalating
+5,Recovery Story,Recovering,Declining,Stable,Improving
+6,Scope Chaos,Declining,Increasing,Increasing,Increasing
+7,Leadership Instability,Volatile,Increasing,Increasing,Increasing
+8,Technology Breakdown,Declining,Escalating,Increasing,Escalating

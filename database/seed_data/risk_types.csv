@@ -1,0 +1,16 @@
+risk_type_id,risk_type_name,risk_category
+1,Resource Shortage,People
+2,Talent Attrition,People
+3,Leadership Change,Governance
+4,Stakeholder Resistance,Governance
+5,Budget Overrun,Financial
+6,Benefit Shortfall,Financial
+7,Technology Failure,Technology
+8,System Integration Issue,Technology
+9,Vendor Delay,External
+10,Vendor Performance Issue,External
+11,Regulatory Change,Compliance
+12,Audit Finding,Compliance
+13,Scope Creep,Delivery
+14,Milestone Slippage,Delivery
+15,Market Change,Strategic

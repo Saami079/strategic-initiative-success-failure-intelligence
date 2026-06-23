@@ -1,0 +1,10 @@
+\i 01_dim_time.sql
+\i 02_dim_department.sql
+\i 03_dim_initiative_type.sql
+\i 04_dim_sponsor.sql
+\i 05_dim_risk_type.sql
+\i 07_dim_priority.sql
+\i 08_dim_complexity.sql
+\i 09_dim_behavior_profile.sql
+\i 06_dim_initiative.sql
+\i 02_create_fact_tables.sql

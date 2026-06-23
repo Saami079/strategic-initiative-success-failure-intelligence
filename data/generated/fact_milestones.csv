@@ -1,0 +1,2017 @@
+milestone_id,initiative_id,milestone_sequence,milestone_name,planned_month,delay_days,milestone_status
+1,1,1,Business Case Approved,4,32,Delayed
+2,1,2,Planning Completed,7,26,Delayed
+3,1,3,Vendor Selection,11,14,Slight Delay
+4,1,4,Solution Design,15,13,Slight Delay
+5,1,5,Build Complete,18,37,Delayed
+6,1,6,Testing Complete,22,-6,Completed
+7,2,1,Business Case Approved,1,-2,Completed
+8,2,2,Planning Completed,2,-4,Completed
+9,2,3,Vendor Selection,2,2,Slight Delay
+10,2,4,Solution Design,3,9,Slight Delay
+11,2,5,Build Complete,4,6,Slight Delay
+12,2,6,Testing Complete,5,6,Slight Delay
+13,2,7,Pilot Launch,5,5,Slight Delay
+14,2,8,Full Deployment,6,6,Slight Delay
+15,2,9,Benefits Review,7,2,Slight Delay
+16,3,1,Business Case Approved,3,15,Slight Delay
+17,3,2,Planning Completed,6,6,Slight Delay
+18,3,3,Vendor Selection,8,7,Slight Delay
+19,3,4,Solution Design,11,4,Slight Delay
+20,3,5,Build Complete,14,-1,Completed
+21,3,6,Testing Complete,17,18,Delayed
+22,4,1,Business Case Approved,3,54,Critical Delay
+23,4,2,Planning Completed,6,30,Delayed
+24,4,3,Vendor Selection,9,72,Critical Delay
+25,4,4,Solution Design,12,44,Delayed
+26,4,5,Build Complete,16,34,Delayed
+27,4,6,Testing Complete,19,35,Delayed
+28,4,7,Pilot Launch,22,12,Slight Delay
+29,4,8,Full Deployment,25,-1,Completed
+30,4,9,Benefits Review,28,45,Delayed
+31,5,1,Business Case Approved,2,-7,Completed
+32,5,2,Planning Completed,4,37,Delayed
+33,5,3,Vendor Selection,6,35,Delayed
+34,5,4,Solution Design,8,5,Slight Delay
+35,5,5,Build Complete,10,24,Delayed
+36,5,6,Testing Complete,12,-1,Completed
+37,5,7,Pilot Launch,14,31,Delayed
+38,5,8,Full Deployment,16,28,Delayed
+39,5,9,Benefits Review,18,9,Slight Delay
+40,5,10,Project Closure,20,-7,Completed
+41,6,1,Business Case Approved,1,6,Slight Delay
+42,6,2,Planning Completed,3,17,Delayed
+43,6,3,Vendor Selection,4,11,Slight Delay
+44,6,4,Solution Design,5,14,Slight Delay
+45,6,5,Build Complete,6,13,Slight Delay
+46,6,6,Testing Complete,8,-1,Completed
+47,6,7,Pilot Launch,9,4,Slight Delay
+48,6,8,Full Deployment,10,6,Slight Delay
+49,6,9,Benefits Review,12,7,Slight Delay
+50,6,10,Project Closure,13,-4,Completed
+51,7,1,Business Case Approved,3,-2,Completed
+52,7,2,Planning Completed,6,30,Delayed
+53,7,3,Vendor Selection,8,27,Delayed
+54,7,4,Solution Design,11,40,Delayed
+55,7,5,Build Complete,14,30,Delayed
+56,7,6,Testing Complete,16,10,Slight Delay
+57,7,7,Pilot Launch,19,43,Delayed
+58,7,8,Full Deployment,22,12,Slight Delay
+59,8,1,Business Case Approved,3,39,Delayed
+60,8,2,Planning Completed,6,10,Slight Delay
+61,8,3,Vendor Selection,9,-6,Completed
+62,8,4,Solution Design,12,15,Slight Delay
+63,8,5,Build Complete,15,33,Delayed
+64,8,6,Testing Complete,18,0,Completed
+65,8,7,Pilot Launch,21,15,Slight Delay
+66,9,1,Business Case Approved,4,27,Delayed
+67,9,2,Planning Completed,8,16,Delayed
+68,9,3,Vendor Selection,12,8,Slight Delay
+69,9,4,Solution Design,15,2,Slight Delay
+70,9,5,Build Complete,19,21,Delayed
+71,9,6,Testing Complete,23,26,Delayed
+72,10,1,Business Case Approved,1,1,Slight Delay
+73,10,2,Planning Completed,1,-3,Completed
+74,10,3,Vendor Selection,2,7,Slight Delay
+75,10,4,Solution Design,3,4,Slight Delay
+76,10,5,Build Complete,4,5,Slight Delay
+77,10,6,Testing Complete,4,-4,Completed
+78,10,7,Pilot Launch,5,-1,Completed
+79,10,8,Full Deployment,6,6,Slight Delay
+80,10,9,Benefits Review,6,7,Slight Delay
+81,10,10,Project Closure,7,1,Slight Delay
+82,11,1,Business Case Approved,2,16,Delayed
+83,11,2,Planning Completed,3,4,Slight Delay
+84,11,3,Vendor Selection,4,17,Delayed
+85,11,4,Solution Design,6,2,Slight Delay
+86,11,5,Build Complete,8,0,Completed
+87,11,6,Testing Complete,9,12,Slight Delay
+88,11,7,Pilot Launch,10,10,Slight Delay
+89,11,8,Full Deployment,12,-2,Completed
+90,11,9,Benefits Review,14,15,Slight Delay
+91,11,10,Project Closure,15,-1,Completed
+92,12,1,Business Case Approved,1,-5,Completed
+93,12,2,Planning Completed,2,6,Slight Delay
+94,12,3,Vendor Selection,3,6,Slight Delay
+95,12,4,Solution Design,4,6,Slight Delay
+96,12,5,Build Complete,6,4,Slight Delay
+97,12,6,Testing Complete,7,2,Slight Delay
+98,12,7,Pilot Launch,8,5,Slight Delay
+99,12,8,Full Deployment,9,-1,Completed
+100,12,9,Benefits Review,10,6,Slight Delay
+101,12,10,Project Closure,11,3,Slight Delay
+102,13,1,Business Case Approved,1,2,Slight Delay
+103,13,2,Planning Completed,2,3,Slight Delay
+104,13,3,Vendor Selection,3,-5,Completed
+105,13,4,Solution Design,4,-3,Completed
+106,13,5,Build Complete,5,-2,Completed
+107,13,6,Testing Complete,6,-4,Completed
+108,13,7,Pilot Launch,7,1,Slight Delay
+109,13,8,Full Deployment,8,5,Slight Delay
+110,14,1,Business Case Approved,1,2,Slight Delay
+111,14,2,Planning Completed,2,7,Slight Delay
+112,14,3,Vendor Selection,3,3,Slight Delay
+113,14,4,Solution Design,4,-4,Completed
+114,14,5,Build Complete,5,6,Slight Delay
+115,14,6,Testing Complete,6,3,Slight Delay
+116,14,7,Pilot Launch,7,4,Slight Delay
+117,14,8,Full Deployment,8,3,Slight Delay
+118,14,9,Benefits Review,9,3,Slight Delay
+119,15,1,Business Case Approved,3,20,Delayed
+120,15,2,Planning Completed,6,33,Delayed
+121,15,3,Vendor Selection,9,6,Slight Delay
+122,15,4,Solution Design,12,23,Delayed
+123,15,5,Build Complete,15,-9,Completed
+124,15,6,Testing Complete,18,9,Slight Delay
+125,16,1,Business Case Approved,2,44,Delayed
+126,16,2,Planning Completed,4,1,Slight Delay
+127,16,3,Vendor Selection,7,5,Slight Delay
+128,16,4,Solution Design,9,12,Slight Delay
+129,16,5,Build Complete,11,44,Delayed
+130,16,6,Testing Complete,14,36,Delayed
+131,16,7,Pilot Launch,16,-9,Completed
+132,16,8,Full Deployment,18,2,Slight Delay
+133,17,1,Business Case Approved,2,-7,Completed
+134,17,2,Planning Completed,4,37,Delayed
+135,17,3,Vendor Selection,6,5,Slight Delay
+136,17,4,Solution Design,8,40,Delayed
+137,17,5,Build Complete,10,6,Slight Delay
+138,17,6,Testing Complete,12,13,Slight Delay
+139,17,7,Pilot Launch,14,26,Delayed
+140,17,8,Full Deployment,16,-4,Completed
+141,17,9,Benefits Review,18,20,Delayed
+142,17,10,Project Closure,20,17,Delayed
+143,18,1,Business Case Approved,1,9,Slight Delay
+144,18,2,Planning Completed,2,4,Slight Delay
+145,18,3,Vendor Selection,3,1,Slight Delay
+146,18,4,Solution Design,4,1,Slight Delay
+147,18,5,Build Complete,4,1,Slight Delay
+148,18,6,Testing Complete,5,7,Slight Delay
+149,18,7,Pilot Launch,6,-1,Completed
+150,18,8,Full Deployment,7,-3,Completed
+151,18,9,Benefits Review,8,0,Completed
+152,19,1,Business Case Approved,2,-4,Completed
+153,19,2,Planning Completed,4,-4,Completed
+154,19,3,Vendor Selection,6,6,Slight Delay
+155,19,4,Solution Design,7,5,Slight Delay
+156,19,5,Build Complete,9,5,Slight Delay
+157,19,6,Testing Complete,11,1,Slight Delay
+158,20,1,Business Case Approved,3,-2,Completed
+159,20,2,Planning Completed,5,39,Delayed
+160,20,3,Vendor Selection,8,17,Delayed
+161,20,4,Solution Design,11,41,Delayed
+162,20,5,Build Complete,13,-2,Completed
+163,20,6,Testing Complete,16,17,Delayed
+164,20,7,Pilot Launch,19,28,Delayed
+165,20,8,Full Deployment,21,17,Delayed
+166,20,9,Benefits Review,24,14,Slight Delay
+167,21,1,Business Case Approved,4,10,Slight Delay
+168,21,2,Planning Completed,7,3,Slight Delay
+169,21,3,Vendor Selection,10,6,Slight Delay
+170,21,4,Solution Design,14,27,Delayed
+171,21,5,Build Complete,18,24,Delayed
+172,21,6,Testing Complete,21,23,Delayed
+173,22,1,Business Case Approved,3,42,Delayed
+174,22,2,Planning Completed,6,-6,Completed
+175,22,3,Vendor Selection,9,8,Slight Delay
+176,22,4,Solution Design,13,-4,Completed
+177,22,5,Build Complete,16,8,Slight Delay
+178,22,6,Testing Complete,19,42,Delayed
+179,22,7,Pilot Launch,22,10,Slight Delay
+180,23,1,Business Case Approved,1,7,Slight Delay
+181,23,2,Planning Completed,3,12,Slight Delay
+182,23,3,Vendor Selection,4,6,Slight Delay
+183,23,4,Solution Design,6,1,Slight Delay
+184,23,5,Build Complete,7,14,Slight Delay
+185,23,6,Testing Complete,8,19,Delayed
+186,23,7,Pilot Launch,10,1,Slight Delay
+187,23,8,Full Deployment,11,14,Slight Delay
+188,23,9,Benefits Review,13,1,Slight Delay
+189,23,10,Project Closure,14,12,Slight Delay
+190,24,1,Business Case Approved,3,34,Delayed
+191,24,2,Planning Completed,6,63,Critical Delay
+192,24,3,Vendor Selection,9,17,Delayed
+193,24,4,Solution Design,12,-3,Completed
+194,24,5,Build Complete,15,-1,Completed
+195,24,6,Testing Complete,18,34,Delayed
+196,24,7,Pilot Launch,21,80,Critical Delay
+197,24,8,Full Deployment,24,2,Slight Delay
+198,24,9,Benefits Review,27,35,Delayed
+199,25,1,Business Case Approved,3,10,Slight Delay
+200,25,2,Planning Completed,6,62,Critical Delay
+201,25,3,Vendor Selection,9,20,Delayed
+202,25,4,Solution Design,12,70,Critical Delay
+203,25,5,Build Complete,16,47,Critical Delay
+204,25,6,Testing Complete,19,44,Delayed
+205,25,7,Pilot Launch,22,7,Slight Delay
+206,25,8,Full Deployment,25,36,Delayed
+207,25,9,Benefits Review,28,75,Critical Delay
+208,26,1,Business Case Approved,4,31,Delayed
+209,26,2,Planning Completed,8,17,Delayed
+210,26,3,Vendor Selection,12,29,Delayed
+211,26,4,Solution Design,16,26,Delayed
+212,26,5,Build Complete,20,13,Slight Delay
+213,26,6,Testing Complete,24,6,Slight Delay
+214,27,1,Business Case Approved,1,-3,Completed
+215,27,2,Planning Completed,2,3,Slight Delay
+216,27,3,Vendor Selection,2,-4,Completed
+217,27,4,Solution Design,3,4,Slight Delay
+218,27,5,Build Complete,4,4,Slight Delay
+219,27,6,Testing Complete,5,-4,Completed
+220,27,7,Pilot Launch,5,6,Slight Delay
+221,27,8,Full Deployment,6,1,Slight Delay
+222,27,9,Benefits Review,7,6,Slight Delay
+223,28,1,Business Case Approved,1,-3,Completed
+224,28,2,Planning Completed,2,2,Slight Delay
+225,28,3,Vendor Selection,4,-3,Completed
+226,28,4,Solution Design,5,-1,Completed
+227,28,5,Build Complete,6,4,Slight Delay
+228,28,6,Testing Complete,7,-3,Completed
+229,29,1,Business Case Approved,3,-5,Completed
+230,29,2,Planning Completed,5,-1,Completed
+231,29,3,Vendor Selection,8,22,Delayed
+232,29,4,Solution Design,10,33,Delayed
+233,29,5,Build Complete,13,-1,Completed
+234,29,6,Testing Complete,15,6,Slight Delay
+235,29,7,Pilot Launch,18,40,Delayed
+236,29,8,Full Deployment,20,44,Delayed
+237,29,9,Benefits Review,23,21,Delayed
+238,30,1,Business Case Approved,3,24,Delayed
+239,30,2,Planning Completed,6,51,Critical Delay
+240,30,3,Vendor Selection,9,49,Critical Delay
+241,30,4,Solution Design,12,19,Delayed
+242,30,5,Build Complete,16,-8,Completed
+243,30,6,Testing Complete,19,5,Slight Delay
+244,30,7,Pilot Launch,22,85,Critical Delay
+245,30,8,Full Deployment,25,31,Delayed
+246,31,1,Business Case Approved,4,36,Delayed
+247,31,2,Planning Completed,8,68,Critical Delay
+248,31,3,Vendor Selection,12,-4,Completed
+249,31,4,Solution Design,16,-2,Completed
+250,31,5,Build Complete,20,17,Delayed
+251,31,6,Testing Complete,24,38,Delayed
+252,31,7,Pilot Launch,28,57,Critical Delay
+253,31,8,Full Deployment,32,39,Delayed
+254,32,1,Business Case Approved,3,41,Delayed
+255,32,2,Planning Completed,5,-2,Completed
+256,32,3,Vendor Selection,8,21,Delayed
+257,32,4,Solution Design,10,19,Delayed
+258,32,5,Build Complete,13,16,Delayed
+259,32,6,Testing Complete,16,34,Delayed
+260,32,7,Pilot Launch,18,4,Slight Delay
+261,32,8,Full Deployment,21,42,Delayed
+262,33,1,Business Case Approved,3,19,Delayed
+263,33,2,Planning Completed,6,18,Delayed
+264,33,3,Vendor Selection,9,36,Delayed
+265,33,4,Solution Design,12,14,Slight Delay
+266,33,5,Build Complete,15,5,Slight Delay
+267,33,6,Testing Complete,18,-9,Completed
+268,33,7,Pilot Launch,21,10,Slight Delay
+269,34,1,Business Case Approved,2,-5,Completed
+270,34,2,Planning Completed,4,17,Delayed
+271,34,3,Vendor Selection,5,8,Slight Delay
+272,34,4,Solution Design,7,-2,Completed
+273,34,5,Build Complete,9,2,Slight Delay
+274,34,6,Testing Complete,11,8,Slight Delay
+275,34,7,Pilot Launch,13,2,Slight Delay
+276,34,8,Full Deployment,14,-3,Completed
+277,34,9,Benefits Review,16,11,Slight Delay
+278,34,10,Project Closure,18,11,Slight Delay
+279,35,1,Business Case Approved,3,5,Slight Delay
+280,35,2,Planning Completed,6,3,Slight Delay
+281,35,3,Vendor Selection,9,26,Delayed
+282,35,4,Solution Design,12,30,Delayed
+283,35,5,Build Complete,15,29,Delayed
+284,35,6,Testing Complete,18,41,Delayed
+285,36,1,Business Case Approved,1,-1,Completed
+286,36,2,Planning Completed,2,-4,Completed
+287,36,3,Vendor Selection,2,4,Slight Delay
+288,36,4,Solution Design,3,8,Slight Delay
+289,36,5,Build Complete,4,9,Slight Delay
+290,36,6,Testing Complete,5,-2,Completed
+291,36,7,Pilot Launch,5,-2,Completed
+292,36,8,Full Deployment,6,-5,Completed
+293,36,9,Benefits Review,7,-3,Completed
+294,37,1,Business Case Approved,1,3,Slight Delay
+295,37,2,Planning Completed,2,0,Completed
+296,37,3,Vendor Selection,4,-1,Completed
+297,37,4,Solution Design,5,7,Slight Delay
+298,37,5,Build Complete,6,1,Slight Delay
+299,37,6,Testing Complete,8,7,Slight Delay
+300,37,7,Pilot Launch,9,9,Slight Delay
+301,37,8,Full Deployment,10,-1,Completed
+302,38,1,Business Case Approved,4,85,Critical Delay
+303,38,2,Planning Completed,9,53,Critical Delay
+304,38,3,Vendor Selection,13,19,Delayed
+305,38,4,Solution Design,17,52,Critical Delay
+306,38,5,Build Complete,21,41,Delayed
+307,38,6,Testing Complete,26,80,Critical Delay
+308,38,7,Pilot Launch,30,15,Slight Delay
+309,39,1,Business Case Approved,2,18,Delayed
+310,39,2,Planning Completed,3,-1,Completed
+311,39,3,Vendor Selection,4,-1,Completed
+312,39,4,Solution Design,6,8,Slight Delay
+313,39,5,Build Complete,8,-4,Completed
+314,39,6,Testing Complete,9,2,Slight Delay
+315,39,7,Pilot Launch,10,5,Slight Delay
+316,39,8,Full Deployment,12,19,Delayed
+317,39,9,Benefits Review,14,19,Delayed
+318,39,10,Project Closure,15,-2,Completed
+319,40,1,Business Case Approved,1,-4,Completed
+320,40,2,Planning Completed,1,6,Slight Delay
+321,40,3,Vendor Selection,2,7,Slight Delay
+322,40,4,Solution Design,3,8,Slight Delay
+323,40,5,Build Complete,4,-2,Completed
+324,40,6,Testing Complete,4,8,Slight Delay
+325,40,7,Pilot Launch,5,-4,Completed
+326,40,8,Full Deployment,6,2,Slight Delay
+327,40,9,Benefits Review,6,2,Slight Delay
+328,40,10,Project Closure,7,-1,Completed
+329,41,1,Business Case Approved,4,32,Delayed
+330,41,2,Planning Completed,7,8,Slight Delay
+331,41,3,Vendor Selection,10,26,Delayed
+332,41,4,Solution Design,14,12,Slight Delay
+333,41,5,Build Complete,18,10,Slight Delay
+334,41,6,Testing Complete,21,38,Delayed
+335,42,1,Business Case Approved,2,13,Slight Delay
+336,42,2,Planning Completed,4,13,Slight Delay
+337,42,3,Vendor Selection,6,4,Slight Delay
+338,42,4,Solution Design,9,1,Slight Delay
+339,42,5,Build Complete,11,-5,Completed
+340,42,6,Testing Complete,13,18,Delayed
+341,43,1,Business Case Approved,1,1,Slight Delay
+342,43,2,Planning Completed,3,-5,Completed
+343,43,3,Vendor Selection,4,-2,Completed
+344,43,4,Solution Design,6,-4,Completed
+345,43,5,Build Complete,7,15,Slight Delay
+346,43,6,Testing Complete,8,17,Delayed
+347,43,7,Pilot Launch,10,-2,Completed
+348,43,8,Full Deployment,11,13,Slight Delay
+349,43,9,Benefits Review,13,-1,Completed
+350,43,10,Project Closure,14,4,Slight Delay
+351,44,1,Business Case Approved,2,12,Slight Delay
+352,44,2,Planning Completed,3,16,Delayed
+353,44,3,Vendor Selection,5,-4,Completed
+354,44,4,Solution Design,6,-1,Completed
+355,44,5,Build Complete,8,2,Slight Delay
+356,44,6,Testing Complete,10,2,Slight Delay
+357,44,7,Pilot Launch,11,19,Delayed
+358,44,8,Full Deployment,13,14,Slight Delay
+359,45,1,Business Case Approved,3,43,Delayed
+360,45,2,Planning Completed,7,17,Delayed
+361,45,3,Vendor Selection,10,17,Delayed
+362,45,4,Solution Design,14,13,Slight Delay
+363,45,5,Build Complete,17,-3,Completed
+364,45,6,Testing Complete,21,41,Delayed
+365,45,7,Pilot Launch,24,-10,Completed
+366,46,1,Business Case Approved,2,-2,Completed
+367,46,2,Planning Completed,4,-1,Completed
+368,46,3,Vendor Selection,6,-4,Completed
+369,46,4,Solution Design,8,-5,Completed
+370,46,5,Build Complete,10,5,Slight Delay
+371,46,6,Testing Complete,12,9,Slight Delay
+372,47,1,Business Case Approved,4,6,Slight Delay
+373,47,2,Planning Completed,7,17,Delayed
+374,47,3,Vendor Selection,11,41,Delayed
+375,47,4,Solution Design,15,28,Delayed
+376,47,5,Build Complete,18,32,Delayed
+377,47,6,Testing Complete,22,21,Delayed
+378,48,1,Business Case Approved,3,0,Completed
+379,48,2,Planning Completed,6,37,Delayed
+380,48,3,Vendor Selection,9,34,Delayed
+381,48,4,Solution Design,12,-9,Completed
+382,48,5,Build Complete,14,29,Delayed
+383,48,6,Testing Complete,17,-6,Completed
+384,48,7,Pilot Launch,20,30,Delayed
+385,48,8,Full Deployment,23,35,Delayed
+386,49,1,Business Case Approved,4,33,Delayed
+387,49,2,Planning Completed,8,2,Slight Delay
+388,49,3,Vendor Selection,12,46,Critical Delay
+389,49,4,Solution Design,17,82,Critical Delay
+390,49,5,Build Complete,21,-2,Completed
+391,49,6,Testing Complete,25,29,Delayed
+392,50,1,Business Case Approved,2,2,Slight Delay
+393,50,2,Planning Completed,3,-2,Completed
+394,50,3,Vendor Selection,5,7,Slight Delay
+395,50,4,Solution Design,6,7,Slight Delay
+396,50,5,Build Complete,8,11,Slight Delay
+397,50,6,Testing Complete,10,2,Slight Delay
+398,50,7,Pilot Launch,11,18,Delayed
+399,50,8,Full Deployment,13,8,Slight Delay
+400,50,9,Benefits Review,14,2,Slight Delay
+401,50,10,Project Closure,16,19,Delayed
+402,51,1,Business Case Approved,1,2,Slight Delay
+403,51,2,Planning Completed,2,-5,Completed
+404,51,3,Vendor Selection,2,3,Slight Delay
+405,51,4,Solution Design,3,3,Slight Delay
+406,51,5,Build Complete,4,-3,Completed
+407,51,6,Testing Complete,5,4,Slight Delay
+408,51,7,Pilot Launch,6,7,Slight Delay
+409,51,8,Full Deployment,6,-4,Completed
+410,51,9,Benefits Review,7,5,Slight Delay
+411,51,10,Project Closure,8,-3,Completed
+412,52,1,Business Case Approved,1,5,Slight Delay
+413,52,2,Planning Completed,3,-5,Completed
+414,52,3,Vendor Selection,4,19,Delayed
+415,52,4,Solution Design,5,-1,Completed
+416,52,5,Build Complete,7,9,Slight Delay
+417,52,6,Testing Complete,8,-1,Completed
+418,52,7,Pilot Launch,9,18,Delayed
+419,52,8,Full Deployment,11,13,Slight Delay
+420,52,9,Benefits Review,12,15,Slight Delay
+421,53,1,Business Case Approved,3,15,Slight Delay
+422,53,2,Planning Completed,6,24,Delayed
+423,53,3,Vendor Selection,8,33,Delayed
+424,53,4,Solution Design,11,36,Delayed
+425,53,5,Build Complete,14,-10,Completed
+426,53,6,Testing Complete,16,26,Delayed
+427,53,7,Pilot Launch,19,-4,Completed
+428,53,8,Full Deployment,22,5,Slight Delay
+429,54,1,Business Case Approved,2,1,Slight Delay
+430,54,2,Planning Completed,3,14,Slight Delay
+431,54,3,Vendor Selection,4,6,Slight Delay
+432,54,4,Solution Design,6,0,Completed
+433,54,5,Build Complete,8,3,Slight Delay
+434,54,6,Testing Complete,9,8,Slight Delay
+435,54,7,Pilot Launch,10,14,Slight Delay
+436,54,8,Full Deployment,12,10,Slight Delay
+437,54,9,Benefits Review,14,18,Delayed
+438,54,10,Project Closure,15,16,Delayed
+439,55,1,Business Case Approved,3,50,Critical Delay
+440,55,2,Planning Completed,6,18,Delayed
+441,55,3,Vendor Selection,8,31,Delayed
+442,55,4,Solution Design,11,1,Slight Delay
+443,55,5,Build Complete,14,27,Delayed
+444,55,6,Testing Complete,17,82,Critical Delay
+445,55,7,Pilot Launch,19,32,Delayed
+446,55,8,Full Deployment,22,1,Slight Delay
+447,55,9,Benefits Review,25,55,Critical Delay
+448,56,1,Business Case Approved,3,76,Critical Delay
+449,56,2,Planning Completed,6,17,Delayed
+450,56,3,Vendor Selection,9,35,Delayed
+451,56,4,Solution Design,12,43,Delayed
+452,56,5,Build Complete,14,14,Slight Delay
+453,56,6,Testing Complete,17,16,Delayed
+454,56,7,Pilot Launch,20,13,Slight Delay
+455,56,8,Full Deployment,23,89,Critical Delay
+456,56,9,Benefits Review,26,64,Critical Delay
+457,56,10,Project Closure,29,74,Critical Delay
+458,57,1,Business Case Approved,2,42,Delayed
+459,57,2,Planning Completed,4,-5,Completed
+460,57,3,Vendor Selection,5,38,Delayed
+461,57,4,Solution Design,7,-7,Completed
+462,57,5,Build Complete,9,16,Delayed
+463,57,6,Testing Complete,11,22,Delayed
+464,57,7,Pilot Launch,13,9,Slight Delay
+465,57,8,Full Deployment,14,-2,Completed
+466,57,9,Benefits Review,16,0,Completed
+467,57,10,Project Closure,18,35,Delayed
+468,58,1,Business Case Approved,1,-1,Completed
+469,58,2,Planning Completed,2,8,Slight Delay
+470,58,3,Vendor Selection,3,-3,Completed
+471,58,4,Solution Design,3,8,Slight Delay
+472,58,5,Build Complete,4,8,Slight Delay
+473,58,6,Testing Complete,5,3,Slight Delay
+474,58,7,Pilot Launch,6,-3,Completed
+475,59,1,Business Case Approved,3,2,Slight Delay
+476,59,2,Planning Completed,6,9,Slight Delay
+477,59,3,Vendor Selection,8,-2,Completed
+478,59,4,Solution Design,11,6,Slight Delay
+479,59,5,Build Complete,14,-3,Completed
+480,59,6,Testing Complete,17,8,Slight Delay
+481,60,1,Business Case Approved,2,5,Slight Delay
+482,60,2,Planning Completed,3,-5,Completed
+483,60,3,Vendor Selection,4,-3,Completed
+484,60,4,Solution Design,6,-3,Completed
+485,60,5,Build Complete,8,7,Slight Delay
+486,60,6,Testing Complete,9,-5,Completed
+487,61,1,Business Case Approved,1,3,Slight Delay
+488,61,2,Planning Completed,2,2,Slight Delay
+489,61,3,Vendor Selection,3,5,Slight Delay
+490,61,4,Solution Design,4,7,Slight Delay
+491,61,5,Build Complete,4,0,Completed
+492,61,6,Testing Complete,5,7,Slight Delay
+493,61,7,Pilot Launch,6,-1,Completed
+494,61,8,Full Deployment,7,9,Slight Delay
+495,62,1,Business Case Approved,3,30,Delayed
+496,62,2,Planning Completed,5,38,Delayed
+497,62,3,Vendor Selection,8,33,Delayed
+498,62,4,Solution Design,10,36,Delayed
+499,62,5,Build Complete,13,19,Delayed
+500,62,6,Testing Complete,16,-8,Completed
+501,62,7,Pilot Launch,18,17,Delayed
+502,62,8,Full Deployment,21,-1,Completed
+503,63,1,Business Case Approved,2,3,Slight Delay
+504,63,2,Planning Completed,4,2,Slight Delay
+505,63,3,Vendor Selection,6,3,Slight Delay
+506,63,4,Solution Design,8,25,Delayed
+507,63,5,Build Complete,10,21,Delayed
+508,63,6,Testing Complete,11,42,Delayed
+509,63,7,Pilot Launch,13,12,Slight Delay
+510,63,8,Full Deployment,15,5,Slight Delay
+511,63,9,Benefits Review,17,-8,Completed
+512,63,10,Project Closure,19,-10,Completed
+513,64,1,Business Case Approved,1,8,Slight Delay
+514,64,2,Planning Completed,3,2,Slight Delay
+515,64,3,Vendor Selection,4,8,Slight Delay
+516,64,4,Solution Design,6,-4,Completed
+517,64,5,Build Complete,7,-4,Completed
+518,64,6,Testing Complete,9,7,Slight Delay
+519,64,7,Pilot Launch,10,-4,Completed
+520,65,1,Business Case Approved,2,5,Slight Delay
+521,65,2,Planning Completed,5,18,Delayed
+522,65,3,Vendor Selection,7,12,Slight Delay
+523,65,4,Solution Design,9,-3,Completed
+524,65,5,Build Complete,12,15,Slight Delay
+525,65,6,Testing Complete,14,16,Delayed
+526,66,1,Business Case Approved,2,39,Delayed
+527,66,2,Planning Completed,4,3,Slight Delay
+528,66,3,Vendor Selection,6,43,Delayed
+529,66,4,Solution Design,8,7,Slight Delay
+530,66,5,Build Complete,10,34,Delayed
+531,66,6,Testing Complete,13,21,Delayed
+532,66,7,Pilot Launch,15,32,Delayed
+533,66,8,Full Deployment,17,24,Delayed
+534,66,9,Benefits Review,19,25,Delayed
+535,66,10,Project Closure,21,23,Delayed
+536,67,1,Business Case Approved,2,13,Slight Delay
+537,67,2,Planning Completed,3,-2,Completed
+538,67,3,Vendor Selection,5,15,Slight Delay
+539,67,4,Solution Design,6,8,Slight Delay
+540,67,5,Build Complete,8,3,Slight Delay
+541,67,6,Testing Complete,9,7,Slight Delay
+542,67,7,Pilot Launch,11,19,Delayed
+543,67,8,Full Deployment,12,16,Delayed
+544,67,9,Benefits Review,14,15,Slight Delay
+545,68,1,Business Case Approved,2,14,Slight Delay
+546,68,2,Planning Completed,3,4,Slight Delay
+547,68,3,Vendor Selection,5,12,Slight Delay
+548,68,4,Solution Design,6,10,Slight Delay
+549,68,5,Build Complete,8,1,Slight Delay
+550,68,6,Testing Complete,10,1,Slight Delay
+551,68,7,Pilot Launch,11,-4,Completed
+552,68,8,Full Deployment,13,-2,Completed
+553,69,1,Business Case Approved,1,2,Slight Delay
+554,69,2,Planning Completed,2,-3,Completed
+555,69,3,Vendor Selection,3,1,Slight Delay
+556,69,4,Solution Design,4,4,Slight Delay
+557,69,5,Build Complete,4,-2,Completed
+558,69,6,Testing Complete,5,0,Completed
+559,69,7,Pilot Launch,6,0,Completed
+560,69,8,Full Deployment,7,2,Slight Delay
+561,70,1,Business Case Approved,1,6,Slight Delay
+562,70,2,Planning Completed,2,-1,Completed
+563,70,3,Vendor Selection,3,1,Slight Delay
+564,70,4,Solution Design,5,0,Completed
+565,70,5,Build Complete,6,-3,Completed
+566,70,6,Testing Complete,7,5,Slight Delay
+567,70,7,Pilot Launch,8,-2,Completed
+568,71,1,Business Case Approved,2,14,Slight Delay
+569,71,2,Planning Completed,5,18,Delayed
+570,71,3,Vendor Selection,7,11,Slight Delay
+571,71,4,Solution Design,10,17,Delayed
+572,71,5,Build Complete,12,16,Delayed
+573,71,6,Testing Complete,15,7,Slight Delay
+574,71,7,Pilot Launch,17,14,Slight Delay
+575,72,1,Business Case Approved,3,15,Slight Delay
+576,72,2,Planning Completed,7,19,Delayed
+577,72,3,Vendor Selection,10,42,Delayed
+578,72,4,Solution Design,13,36,Delayed
+579,72,5,Build Complete,16,16,Delayed
+580,72,6,Testing Complete,20,25,Delayed
+581,72,7,Pilot Launch,23,1,Slight Delay
+582,73,1,Business Case Approved,4,45,Delayed
+583,73,2,Planning Completed,7,43,Delayed
+584,73,3,Vendor Selection,11,66,Critical Delay
+585,73,4,Solution Design,14,53,Critical Delay
+586,73,5,Build Complete,18,-3,Completed
+587,73,6,Testing Complete,22,18,Delayed
+588,73,7,Pilot Launch,25,7,Slight Delay
+589,73,8,Full Deployment,29,63,Critical Delay
+590,73,9,Benefits Review,32,-7,Completed
+591,73,10,Project Closure,36,10,Slight Delay
+592,74,1,Business Case Approved,3,28,Delayed
+593,74,2,Planning Completed,6,17,Delayed
+594,74,3,Vendor Selection,9,37,Delayed
+595,74,4,Solution Design,12,40,Delayed
+596,74,5,Build Complete,15,-3,Completed
+597,74,6,Testing Complete,18,42,Delayed
+598,74,7,Pilot Launch,21,23,Delayed
+599,74,8,Full Deployment,24,24,Delayed
+600,75,1,Business Case Approved,3,10,Slight Delay
+601,75,2,Planning Completed,5,13,Slight Delay
+602,75,3,Vendor Selection,8,9,Slight Delay
+603,75,4,Solution Design,11,-3,Completed
+604,75,5,Build Complete,13,8,Slight Delay
+605,75,6,Testing Complete,16,18,Delayed
+606,76,1,Business Case Approved,3,-3,Completed
+607,76,2,Planning Completed,5,42,Delayed
+608,76,3,Vendor Selection,8,42,Delayed
+609,76,4,Solution Design,10,-1,Completed
+610,76,5,Build Complete,13,34,Delayed
+611,76,6,Testing Complete,15,12,Slight Delay
+612,76,7,Pilot Launch,18,22,Delayed
+613,76,8,Full Deployment,20,14,Slight Delay
+614,76,9,Benefits Review,23,33,Delayed
+615,77,1,Business Case Approved,2,14,Slight Delay
+616,77,2,Planning Completed,3,18,Delayed
+617,77,3,Vendor Selection,5,18,Delayed
+618,77,4,Solution Design,7,-3,Completed
+619,77,5,Build Complete,8,1,Slight Delay
+620,77,6,Testing Complete,10,13,Slight Delay
+621,77,7,Pilot Launch,12,9,Slight Delay
+622,77,8,Full Deployment,14,-4,Completed
+623,77,9,Benefits Review,15,-3,Completed
+624,77,10,Project Closure,17,8,Slight Delay
+625,78,1,Business Case Approved,4,6,Slight Delay
+626,78,2,Planning Completed,8,7,Slight Delay
+627,78,3,Vendor Selection,12,2,Slight Delay
+628,78,4,Solution Design,16,46,Critical Delay
+629,78,5,Build Complete,19,-10,Completed
+630,78,6,Testing Complete,23,47,Critical Delay
+631,78,7,Pilot Launch,27,37,Delayed
+632,78,8,Full Deployment,31,36,Delayed
+633,78,9,Benefits Review,35,57,Critical Delay
+634,79,1,Business Case Approved,2,30,Delayed
+635,79,2,Planning Completed,5,32,Delayed
+636,79,3,Vendor Selection,7,40,Delayed
+637,79,4,Solution Design,10,33,Delayed
+638,79,5,Build Complete,12,18,Delayed
+639,79,6,Testing Complete,14,17,Delayed
+640,79,7,Pilot Launch,17,2,Slight Delay
+641,79,8,Full Deployment,19,22,Delayed
+642,80,1,Business Case Approved,3,41,Delayed
+643,80,2,Planning Completed,6,36,Delayed
+644,80,3,Vendor Selection,10,-4,Completed
+645,80,4,Solution Design,13,33,Delayed
+646,80,5,Build Complete,16,-4,Completed
+647,80,6,Testing Complete,19,29,Delayed
+648,81,1,Business Case Approved,3,7,Slight Delay
+649,81,2,Planning Completed,6,11,Slight Delay
+650,81,3,Vendor Selection,8,13,Slight Delay
+651,81,4,Solution Design,11,5,Slight Delay
+652,81,5,Build Complete,14,18,Delayed
+653,81,6,Testing Complete,17,14,Slight Delay
+654,82,1,Business Case Approved,3,26,Delayed
+655,82,2,Planning Completed,7,30,Delayed
+656,82,3,Vendor Selection,10,8,Slight Delay
+657,82,4,Solution Design,14,30,Delayed
+658,82,5,Build Complete,17,39,Delayed
+659,82,6,Testing Complete,21,34,Delayed
+660,82,7,Pilot Launch,24,31,Delayed
+661,83,1,Business Case Approved,2,4,Slight Delay
+662,83,2,Planning Completed,4,33,Delayed
+663,83,3,Vendor Selection,6,10,Slight Delay
+664,83,4,Solution Design,8,19,Delayed
+665,83,5,Build Complete,10,7,Slight Delay
+666,83,6,Testing Complete,12,7,Slight Delay
+667,83,7,Pilot Launch,14,-2,Completed
+668,83,8,Full Deployment,16,42,Delayed
+669,83,9,Benefits Review,18,-2,Completed
+670,84,1,Business Case Approved,2,18,Delayed
+671,84,2,Planning Completed,4,8,Slight Delay
+672,84,3,Vendor Selection,6,5,Slight Delay
+673,84,4,Solution Design,8,13,Slight Delay
+674,84,5,Build Complete,10,4,Slight Delay
+675,84,6,Testing Complete,12,-2,Completed
+676,85,1,Business Case Approved,3,7,Slight Delay
+677,85,2,Planning Completed,6,45,Delayed
+678,85,3,Vendor Selection,9,84,Critical Delay
+679,85,4,Solution Design,12,83,Critical Delay
+680,85,5,Build Complete,16,26,Delayed
+681,85,6,Testing Complete,19,68,Critical Delay
+682,85,7,Pilot Launch,22,51,Critical Delay
+683,85,8,Full Deployment,25,37,Delayed
+684,85,9,Benefits Review,28,3,Slight Delay
+685,86,1,Business Case Approved,3,25,Delayed
+686,86,2,Planning Completed,6,44,Delayed
+687,86,3,Vendor Selection,9,-10,Completed
+688,86,4,Solution Design,11,29,Delayed
+689,86,5,Build Complete,14,36,Delayed
+690,86,6,Testing Complete,17,42,Delayed
+691,86,7,Pilot Launch,20,13,Slight Delay
+692,87,1,Business Case Approved,5,17,Delayed
+693,87,2,Planning Completed,11,75,Critical Delay
+694,87,3,Vendor Selection,16,77,Critical Delay
+695,87,4,Solution Design,21,53,Critical Delay
+696,87,5,Build Complete,27,2,Slight Delay
+697,87,6,Testing Complete,32,2,Slight Delay
+698,88,1,Business Case Approved,2,9,Slight Delay
+699,88,2,Planning Completed,4,-5,Completed
+700,88,3,Vendor Selection,6,12,Slight Delay
+701,88,4,Solution Design,8,8,Slight Delay
+702,88,5,Build Complete,11,-5,Completed
+703,88,6,Testing Complete,13,-3,Completed
+704,88,7,Pilot Launch,15,6,Slight Delay
+705,88,8,Full Deployment,17,13,Slight Delay
+706,89,1,Business Case Approved,1,5,Slight Delay
+707,89,2,Planning Completed,2,2,Slight Delay
+708,89,3,Vendor Selection,4,19,Delayed
+709,89,4,Solution Design,5,6,Slight Delay
+710,89,5,Build Complete,6,2,Slight Delay
+711,89,6,Testing Complete,7,6,Slight Delay
+712,89,7,Pilot Launch,8,-5,Completed
+713,89,8,Full Deployment,10,2,Slight Delay
+714,89,9,Benefits Review,11,7,Slight Delay
+715,89,10,Project Closure,12,17,Delayed
+716,90,1,Business Case Approved,1,14,Slight Delay
+717,90,2,Planning Completed,3,8,Slight Delay
+718,90,3,Vendor Selection,4,-3,Completed
+719,90,4,Solution Design,5,4,Slight Delay
+720,90,5,Build Complete,7,19,Delayed
+721,90,6,Testing Complete,8,-4,Completed
+722,90,7,Pilot Launch,9,16,Delayed
+723,90,8,Full Deployment,11,12,Slight Delay
+724,90,9,Benefits Review,12,2,Slight Delay
+725,91,1,Business Case Approved,1,15,Slight Delay
+726,91,2,Planning Completed,3,-4,Completed
+727,91,3,Vendor Selection,4,-3,Completed
+728,91,4,Solution Design,5,11,Slight Delay
+729,91,5,Build Complete,7,19,Delayed
+730,91,6,Testing Complete,8,-5,Completed
+731,91,7,Pilot Launch,9,11,Slight Delay
+732,91,8,Full Deployment,11,-2,Completed
+733,91,9,Benefits Review,12,11,Slight Delay
+734,92,1,Business Case Approved,2,-3,Completed
+735,92,2,Planning Completed,3,12,Slight Delay
+736,92,3,Vendor Selection,5,17,Delayed
+737,92,4,Solution Design,7,16,Delayed
+738,92,5,Build Complete,8,-5,Completed
+739,92,6,Testing Complete,10,1,Slight Delay
+740,92,7,Pilot Launch,12,1,Slight Delay
+741,92,8,Full Deployment,13,6,Slight Delay
+742,92,9,Benefits Review,15,-2,Completed
+743,93,1,Business Case Approved,1,14,Slight Delay
+744,93,2,Planning Completed,3,15,Slight Delay
+745,93,3,Vendor Selection,4,-1,Completed
+746,93,4,Solution Design,6,-5,Completed
+747,93,5,Build Complete,7,17,Delayed
+748,93,6,Testing Complete,8,2,Slight Delay
+749,93,7,Pilot Launch,10,11,Slight Delay
+750,93,8,Full Deployment,11,17,Delayed
+751,93,9,Benefits Review,13,-5,Completed
+752,93,10,Project Closure,14,-5,Completed
+753,94,1,Business Case Approved,3,-2,Completed
+754,94,2,Planning Completed,7,-8,Completed
+755,94,3,Vendor Selection,10,35,Delayed
+756,94,4,Solution Design,13,23,Delayed
+757,94,5,Build Complete,17,43,Delayed
+758,94,6,Testing Complete,20,34,Delayed
+759,95,1,Business Case Approved,2,3,Slight Delay
+760,95,2,Planning Completed,4,5,Slight Delay
+761,95,3,Vendor Selection,6,36,Delayed
+762,95,4,Solution Design,8,3,Slight Delay
+763,95,5,Build Complete,10,-7,Completed
+764,95,6,Testing Complete,13,26,Delayed
+765,95,7,Pilot Launch,15,34,Delayed
+766,95,8,Full Deployment,17,43,Delayed
+767,95,9,Benefits Review,19,41,Delayed
+768,95,10,Project Closure,21,-4,Completed
+769,96,1,Business Case Approved,3,74,Critical Delay
+770,96,2,Planning Completed,6,59,Critical Delay
+771,96,3,Vendor Selection,9,71,Critical Delay
+772,96,4,Solution Design,12,73,Critical Delay
+773,96,5,Build Complete,14,34,Delayed
+774,96,6,Testing Complete,17,-6,Completed
+775,96,7,Pilot Launch,20,35,Delayed
+776,96,8,Full Deployment,23,10,Slight Delay
+777,96,9,Benefits Review,26,1,Slight Delay
+778,97,1,Business Case Approved,3,12,Slight Delay
+779,97,2,Planning Completed,6,7,Slight Delay
+780,97,3,Vendor Selection,9,8,Slight Delay
+781,97,4,Solution Design,12,13,Slight Delay
+782,97,5,Build Complete,15,8,Slight Delay
+783,97,6,Testing Complete,18,10,Slight Delay
+784,98,1,Business Case Approved,2,16,Delayed
+785,98,2,Planning Completed,4,6,Slight Delay
+786,98,3,Vendor Selection,6,-2,Completed
+787,98,4,Solution Design,8,15,Slight Delay
+788,98,5,Build Complete,10,13,Slight Delay
+789,98,6,Testing Complete,12,-4,Completed
+790,99,1,Business Case Approved,3,-10,Completed
+791,99,2,Planning Completed,7,4,Slight Delay
+792,99,3,Vendor Selection,10,-5,Completed
+793,99,4,Solution Design,13,29,Delayed
+794,99,5,Build Complete,17,18,Delayed
+795,99,6,Testing Complete,20,43,Delayed
+796,100,1,Business Case Approved,1,4,Slight Delay
+797,100,2,Planning Completed,1,2,Slight Delay
+798,100,3,Vendor Selection,2,-5,Completed
+799,100,4,Solution Design,3,-4,Completed
+800,100,5,Build Complete,3,4,Slight Delay
+801,100,6,Testing Complete,4,-5,Completed
+802,100,7,Pilot Launch,5,-5,Completed
+803,100,8,Full Deployment,5,-2,Completed
+804,100,9,Benefits Review,6,8,Slight Delay
+805,101,1,Business Case Approved,2,12,Slight Delay
+806,101,2,Planning Completed,4,5,Slight Delay
+807,101,3,Vendor Selection,6,-1,Completed
+808,101,4,Solution Design,8,4,Slight Delay
+809,101,5,Build Complete,9,-3,Completed
+810,101,6,Testing Complete,11,14,Slight Delay
+811,101,7,Pilot Launch,13,-1,Completed
+812,101,8,Full Deployment,15,4,Slight Delay
+813,102,1,Business Case Approved,1,3,Slight Delay
+814,102,2,Planning Completed,1,1,Slight Delay
+815,102,3,Vendor Selection,2,3,Slight Delay
+816,102,4,Solution Design,3,6,Slight Delay
+817,102,5,Build Complete,4,-2,Completed
+818,102,6,Testing Complete,4,4,Slight Delay
+819,102,7,Pilot Launch,5,8,Slight Delay
+820,102,8,Full Deployment,6,3,Slight Delay
+821,102,9,Benefits Review,6,1,Slight Delay
+822,102,10,Project Closure,7,-3,Completed
+823,103,1,Business Case Approved,1,9,Slight Delay
+824,103,2,Planning Completed,2,3,Slight Delay
+825,103,3,Vendor Selection,3,-1,Completed
+826,103,4,Solution Design,3,1,Slight Delay
+827,103,5,Build Complete,4,3,Slight Delay
+828,103,6,Testing Complete,5,3,Slight Delay
+829,103,7,Pilot Launch,6,5,Slight Delay
+830,104,1,Business Case Approved,3,25,Delayed
+831,104,2,Planning Completed,6,14,Slight Delay
+832,104,3,Vendor Selection,9,41,Delayed
+833,104,4,Solution Design,12,-2,Completed
+834,104,5,Build Complete,15,-2,Completed
+835,104,6,Testing Complete,18,15,Slight Delay
+836,104,7,Pilot Launch,21,17,Delayed
+837,105,1,Business Case Approved,2,5,Slight Delay
+838,105,2,Planning Completed,4,17,Delayed
+839,105,3,Vendor Selection,5,6,Slight Delay
+840,105,4,Solution Design,7,-2,Completed
+841,105,5,Build Complete,9,-3,Completed
+842,105,6,Testing Complete,11,19,Delayed
+843,105,7,Pilot Launch,12,-2,Completed
+844,105,8,Full Deployment,14,18,Delayed
+845,105,9,Benefits Review,16,1,Slight Delay
+846,106,1,Business Case Approved,4,6,Slight Delay
+847,106,2,Planning Completed,7,23,Delayed
+848,106,3,Vendor Selection,10,13,Slight Delay
+849,106,4,Solution Design,14,33,Delayed
+850,106,5,Build Complete,18,23,Delayed
+851,106,6,Testing Complete,21,12,Slight Delay
+852,107,1,Business Case Approved,2,19,Delayed
+853,107,2,Planning Completed,4,5,Slight Delay
+854,107,3,Vendor Selection,6,-2,Completed
+855,107,4,Solution Design,8,5,Slight Delay
+856,107,5,Build Complete,9,16,Delayed
+857,107,6,Testing Complete,11,0,Completed
+858,107,7,Pilot Launch,13,18,Delayed
+859,107,8,Full Deployment,15,9,Slight Delay
+860,107,9,Benefits Review,17,10,Slight Delay
+861,108,1,Business Case Approved,3,40,Delayed
+862,108,2,Planning Completed,6,-9,Completed
+863,108,3,Vendor Selection,9,6,Slight Delay
+864,108,4,Solution Design,13,13,Slight Delay
+865,108,5,Build Complete,16,16,Delayed
+866,108,6,Testing Complete,19,16,Delayed
+867,108,7,Pilot Launch,22,-2,Completed
+868,109,1,Business Case Approved,1,-4,Completed
+869,109,2,Planning Completed,3,3,Slight Delay
+870,109,3,Vendor Selection,4,0,Completed
+871,109,4,Solution Design,6,3,Slight Delay
+872,109,5,Build Complete,7,3,Slight Delay
+873,109,6,Testing Complete,9,5,Slight Delay
+874,109,7,Pilot Launch,10,3,Slight Delay
+875,110,1,Business Case Approved,2,22,Delayed
+876,110,2,Planning Completed,5,25,Delayed
+877,110,3,Vendor Selection,7,23,Delayed
+878,110,4,Solution Design,9,7,Slight Delay
+879,110,5,Build Complete,12,3,Slight Delay
+880,110,6,Testing Complete,14,33,Delayed
+881,110,7,Pilot Launch,16,8,Slight Delay
+882,110,8,Full Deployment,19,20,Delayed
+883,110,9,Benefits Review,21,0,Completed
+884,111,1,Business Case Approved,2,2,Slight Delay
+885,111,2,Planning Completed,3,4,Slight Delay
+886,111,3,Vendor Selection,4,2,Slight Delay
+887,111,4,Solution Design,6,0,Completed
+888,111,5,Build Complete,8,9,Slight Delay
+889,111,6,Testing Complete,9,2,Slight Delay
+890,111,7,Pilot Launch,10,7,Slight Delay
+891,111,8,Full Deployment,12,6,Slight Delay
+892,112,1,Business Case Approved,2,38,Delayed
+893,112,2,Planning Completed,5,-3,Completed
+894,112,3,Vendor Selection,7,40,Delayed
+895,112,4,Solution Design,10,36,Delayed
+896,112,5,Build Complete,12,17,Delayed
+897,112,6,Testing Complete,14,30,Delayed
+898,112,7,Pilot Launch,17,18,Delayed
+899,112,8,Full Deployment,19,4,Slight Delay
+900,113,1,Business Case Approved,1,-2,Completed
+901,113,2,Planning Completed,2,-1,Completed
+902,113,3,Vendor Selection,3,2,Slight Delay
+903,113,4,Solution Design,4,7,Slight Delay
+904,113,5,Build Complete,4,0,Completed
+905,113,6,Testing Complete,5,2,Slight Delay
+906,113,7,Pilot Launch,6,-5,Completed
+907,113,8,Full Deployment,7,-4,Completed
+908,113,9,Benefits Review,8,-5,Completed
+909,114,1,Business Case Approved,2,8,Slight Delay
+910,114,2,Planning Completed,3,7,Slight Delay
+911,114,3,Vendor Selection,5,7,Slight Delay
+912,114,4,Solution Design,7,-5,Completed
+913,114,5,Build Complete,8,-4,Completed
+914,114,6,Testing Complete,10,-1,Completed
+915,115,1,Business Case Approved,2,3,Slight Delay
+916,115,2,Planning Completed,4,7,Slight Delay
+917,115,3,Vendor Selection,5,-1,Completed
+918,115,4,Solution Design,7,13,Slight Delay
+919,115,5,Build Complete,9,2,Slight Delay
+920,115,6,Testing Complete,10,-4,Completed
+921,115,7,Pilot Launch,12,13,Slight Delay
+922,115,8,Full Deployment,14,17,Delayed
+923,116,1,Business Case Approved,4,14,Slight Delay
+924,116,2,Planning Completed,7,35,Delayed
+925,116,3,Vendor Selection,11,28,Delayed
+926,116,4,Solution Design,15,37,Delayed
+927,116,5,Build Complete,18,12,Slight Delay
+928,116,6,Testing Complete,22,10,Slight Delay
+929,117,1,Business Case Approved,2,-2,Completed
+930,117,2,Planning Completed,4,3,Slight Delay
+931,117,3,Vendor Selection,7,23,Delayed
+932,117,4,Solution Design,9,26,Delayed
+933,117,5,Build Complete,11,-4,Completed
+934,117,6,Testing Complete,13,17,Delayed
+935,117,7,Pilot Launch,16,10,Slight Delay
+936,117,8,Full Deployment,18,17,Delayed
+937,117,9,Benefits Review,20,42,Delayed
+938,118,1,Business Case Approved,3,44,Delayed
+939,118,2,Planning Completed,6,14,Slight Delay
+940,118,3,Vendor Selection,9,32,Delayed
+941,118,4,Solution Design,12,13,Slight Delay
+942,118,5,Build Complete,15,7,Slight Delay
+943,118,6,Testing Complete,18,32,Delayed
+944,119,1,Business Case Approved,1,-2,Completed
+945,119,2,Planning Completed,3,12,Slight Delay
+946,119,3,Vendor Selection,4,13,Slight Delay
+947,119,4,Solution Design,6,4,Slight Delay
+948,119,5,Build Complete,7,18,Delayed
+949,119,6,Testing Complete,9,11,Slight Delay
+950,119,7,Pilot Launch,10,3,Slight Delay
+951,119,8,Full Deployment,12,-5,Completed
+952,119,9,Benefits Review,13,11,Slight Delay
+953,120,1,Business Case Approved,1,6,Slight Delay
+954,120,2,Planning Completed,2,2,Slight Delay
+955,120,3,Vendor Selection,3,2,Slight Delay
+956,120,4,Solution Design,5,-3,Completed
+957,120,5,Build Complete,6,5,Slight Delay
+958,120,6,Testing Complete,7,-3,Completed
+959,120,7,Pilot Launch,8,1,Slight Delay
+960,121,1,Business Case Approved,2,18,Delayed
+961,121,2,Planning Completed,3,19,Delayed
+962,121,3,Vendor Selection,4,18,Delayed
+963,121,4,Solution Design,6,8,Slight Delay
+964,121,5,Build Complete,8,0,Completed
+965,121,6,Testing Complete,9,15,Slight Delay
+966,121,7,Pilot Launch,10,15,Slight Delay
+967,121,8,Full Deployment,12,19,Delayed
+968,121,9,Benefits Review,14,11,Slight Delay
+969,121,10,Project Closure,15,-2,Completed
+970,122,1,Business Case Approved,2,6,Slight Delay
+971,122,2,Planning Completed,4,16,Delayed
+972,122,3,Vendor Selection,5,4,Slight Delay
+973,122,4,Solution Design,7,3,Slight Delay
+974,122,5,Build Complete,9,-3,Completed
+975,122,6,Testing Complete,10,15,Slight Delay
+976,122,7,Pilot Launch,12,13,Slight Delay
+977,122,8,Full Deployment,14,-4,Completed
+978,123,1,Business Case Approved,3,37,Delayed
+979,123,2,Planning Completed,7,36,Delayed
+980,123,3,Vendor Selection,10,81,Critical Delay
+981,123,4,Solution Design,14,5,Slight Delay
+982,123,5,Build Complete,17,20,Delayed
+983,123,6,Testing Complete,20,8,Slight Delay
+984,123,7,Pilot Launch,24,14,Slight Delay
+985,123,8,Full Deployment,27,80,Critical Delay
+986,124,1,Business Case Approved,2,-4,Completed
+987,124,2,Planning Completed,3,10,Slight Delay
+988,124,3,Vendor Selection,4,0,Completed
+989,124,4,Solution Design,6,-1,Completed
+990,124,5,Build Complete,8,2,Slight Delay
+991,124,6,Testing Complete,9,-1,Completed
+992,124,7,Pilot Launch,10,7,Slight Delay
+993,124,8,Full Deployment,12,19,Delayed
+994,124,9,Benefits Review,14,9,Slight Delay
+995,124,10,Project Closure,15,13,Slight Delay
+996,125,1,Business Case Approved,2,-5,Completed
+997,125,2,Planning Completed,4,-3,Completed
+998,125,3,Vendor Selection,6,1,Slight Delay
+999,125,4,Solution Design,8,1,Slight Delay
+1000,125,5,Build Complete,11,16,Delayed
+1001,125,6,Testing Complete,13,16,Delayed
+1002,125,7,Pilot Launch,15,16,Delayed
+1003,125,8,Full Deployment,17,10,Slight Delay
+1004,126,1,Business Case Approved,3,54,Critical Delay
+1005,126,2,Planning Completed,6,30,Delayed
+1006,126,3,Vendor Selection,10,57,Critical Delay
+1007,126,4,Solution Design,13,69,Critical Delay
+1008,126,5,Build Complete,16,66,Critical Delay
+1009,126,6,Testing Complete,20,51,Critical Delay
+1010,126,7,Pilot Launch,23,-5,Completed
+1011,126,8,Full Deployment,26,62,Critical Delay
+1012,127,1,Business Case Approved,3,13,Slight Delay
+1013,127,2,Planning Completed,5,8,Slight Delay
+1014,127,3,Vendor Selection,8,17,Delayed
+1015,127,4,Solution Design,10,3,Slight Delay
+1016,127,5,Build Complete,13,18,Delayed
+1017,127,6,Testing Complete,15,16,Delayed
+1018,127,7,Pilot Launch,18,3,Slight Delay
+1019,128,1,Business Case Approved,1,2,Slight Delay
+1020,128,2,Planning Completed,2,6,Slight Delay
+1021,128,3,Vendor Selection,2,5,Slight Delay
+1022,128,4,Solution Design,3,7,Slight Delay
+1023,128,5,Build Complete,4,0,Completed
+1024,128,6,Testing Complete,4,2,Slight Delay
+1025,128,7,Pilot Launch,5,1,Slight Delay
+1026,128,8,Full Deployment,6,8,Slight Delay
+1027,129,1,Business Case Approved,2,9,Slight Delay
+1028,129,2,Planning Completed,3,-2,Completed
+1029,129,3,Vendor Selection,5,16,Delayed
+1030,129,4,Solution Design,7,4,Slight Delay
+1031,129,5,Build Complete,9,3,Slight Delay
+1032,129,6,Testing Complete,10,9,Slight Delay
+1033,129,7,Pilot Launch,12,7,Slight Delay
+1034,130,1,Business Case Approved,2,19,Delayed
+1035,130,2,Planning Completed,5,18,Delayed
+1036,130,3,Vendor Selection,7,-5,Completed
+1037,130,4,Solution Design,10,-9,Completed
+1038,130,5,Build Complete,12,11,Slight Delay
+1039,130,6,Testing Complete,14,44,Delayed
+1040,130,7,Pilot Launch,17,40,Delayed
+1041,130,8,Full Deployment,19,24,Delayed
+1042,130,9,Benefits Review,22,24,Delayed
+1043,130,10,Project Closure,24,11,Slight Delay
+1044,131,1,Business Case Approved,4,-10,Completed
+1045,131,2,Planning Completed,7,8,Slight Delay
+1046,131,3,Vendor Selection,10,7,Slight Delay
+1047,131,4,Solution Design,14,0,Completed
+1048,131,5,Build Complete,18,4,Slight Delay
+1049,131,6,Testing Complete,21,-9,Completed
+1050,132,1,Business Case Approved,2,18,Delayed
+1051,132,2,Planning Completed,4,12,Slight Delay
+1052,132,3,Vendor Selection,5,6,Slight Delay
+1053,132,4,Solution Design,7,5,Slight Delay
+1054,132,5,Build Complete,9,2,Slight Delay
+1055,132,6,Testing Complete,11,-2,Completed
+1056,132,7,Pilot Launch,12,9,Slight Delay
+1057,132,8,Full Deployment,14,9,Slight Delay
+1058,132,9,Benefits Review,16,-5,Completed
+1059,133,1,Business Case Approved,2,5,Slight Delay
+1060,133,2,Planning Completed,5,-1,Completed
+1061,133,3,Vendor Selection,7,28,Delayed
+1062,133,4,Solution Design,10,18,Delayed
+1063,133,5,Build Complete,12,24,Delayed
+1064,133,6,Testing Complete,14,29,Delayed
+1065,133,7,Pilot Launch,17,43,Delayed
+1066,133,8,Full Deployment,19,34,Delayed
+1067,134,1,Business Case Approved,3,77,Critical Delay
+1068,134,2,Planning Completed,6,37,Delayed
+1069,134,3,Vendor Selection,10,88,Critical Delay
+1070,134,4,Solution Design,13,66,Critical Delay
+1071,134,5,Build Complete,16,55,Critical Delay
+1072,134,6,Testing Complete,19,80,Critical Delay
+1073,134,7,Pilot Launch,23,41,Delayed
+1074,134,8,Full Deployment,26,62,Critical Delay
+1075,134,9,Benefits Review,29,18,Delayed
+1076,135,1,Business Case Approved,2,10,Slight Delay
+1077,135,2,Planning Completed,3,14,Slight Delay
+1078,135,3,Vendor Selection,5,6,Slight Delay
+1079,135,4,Solution Design,7,16,Delayed
+1080,135,5,Build Complete,8,-4,Completed
+1081,135,6,Testing Complete,10,-3,Completed
+1082,135,7,Pilot Launch,12,7,Slight Delay
+1083,135,8,Full Deployment,14,13,Slight Delay
+1084,135,9,Benefits Review,15,15,Slight Delay
+1085,135,10,Project Closure,17,6,Slight Delay
+1086,136,1,Business Case Approved,3,45,Delayed
+1087,136,2,Planning Completed,6,86,Critical Delay
+1088,136,3,Vendor Selection,8,55,Critical Delay
+1089,136,4,Solution Design,11,31,Delayed
+1090,136,5,Build Complete,14,86,Critical Delay
+1091,136,6,Testing Complete,17,0,Completed
+1092,136,7,Pilot Launch,19,88,Critical Delay
+1093,136,8,Full Deployment,22,5,Slight Delay
+1094,136,9,Benefits Review,25,18,Delayed
+1095,137,1,Business Case Approved,3,63,Critical Delay
+1096,137,2,Planning Completed,6,87,Critical Delay
+1097,137,3,Vendor Selection,9,64,Critical Delay
+1098,137,4,Solution Design,12,53,Critical Delay
+1099,137,5,Build Complete,15,24,Delayed
+1100,137,6,Testing Complete,18,-10,Completed
+1101,137,7,Pilot Launch,21,2,Slight Delay
+1102,137,8,Full Deployment,24,19,Delayed
+1103,137,9,Benefits Review,27,-6,Completed
+1104,137,10,Project Closure,30,40,Delayed
+1105,138,1,Business Case Approved,2,42,Delayed
+1106,138,2,Planning Completed,4,16,Delayed
+1107,138,3,Vendor Selection,6,38,Delayed
+1108,138,4,Solution Design,8,44,Delayed
+1109,138,5,Build Complete,11,37,Delayed
+1110,138,6,Testing Complete,13,15,Slight Delay
+1111,138,7,Pilot Launch,15,7,Slight Delay
+1112,138,8,Full Deployment,17,43,Delayed
+1113,138,9,Benefits Review,19,3,Slight Delay
+1114,139,1,Business Case Approved,3,-6,Completed
+1115,139,2,Planning Completed,5,33,Delayed
+1116,139,3,Vendor Selection,8,25,Delayed
+1117,139,4,Solution Design,10,-6,Completed
+1118,139,5,Build Complete,13,2,Slight Delay
+1119,139,6,Testing Complete,16,20,Delayed
+1120,139,7,Pilot Launch,18,19,Delayed
+1121,139,8,Full Deployment,21,34,Delayed
+1122,140,1,Business Case Approved,3,40,Delayed
+1123,140,2,Planning Completed,7,14,Slight Delay
+1124,140,3,Vendor Selection,10,35,Delayed
+1125,140,4,Solution Design,13,3,Slight Delay
+1126,140,5,Build Complete,16,-8,Completed
+1127,140,6,Testing Complete,20,-7,Completed
+1128,140,7,Pilot Launch,23,10,Slight Delay
+1129,141,1,Business Case Approved,2,-8,Completed
+1130,141,2,Planning Completed,4,10,Slight Delay
+1131,141,3,Vendor Selection,5,-4,Completed
+1132,141,4,Solution Design,7,41,Delayed
+1133,141,5,Build Complete,9,27,Delayed
+1134,141,6,Testing Complete,11,31,Delayed
+1135,141,7,Pilot Launch,13,29,Delayed
+1136,141,8,Full Deployment,14,26,Delayed
+1137,141,9,Benefits Review,16,32,Delayed
+1138,141,10,Project Closure,18,-10,Completed
+1139,142,1,Business Case Approved,2,13,Slight Delay
+1140,142,2,Planning Completed,3,13,Slight Delay
+1141,142,3,Vendor Selection,5,4,Slight Delay
+1142,142,4,Solution Design,6,15,Slight Delay
+1143,142,5,Build Complete,8,4,Slight Delay
+1144,142,6,Testing Complete,10,-4,Completed
+1145,142,7,Pilot Launch,11,17,Delayed
+1146,142,8,Full Deployment,13,0,Completed
+1147,142,9,Benefits Review,14,-3,Completed
+1148,142,10,Project Closure,16,10,Slight Delay
+1149,143,1,Business Case Approved,3,75,Critical Delay
+1150,143,2,Planning Completed,7,34,Delayed
+1151,143,3,Vendor Selection,10,-10,Completed
+1152,143,4,Solution Design,14,85,Critical Delay
+1153,143,5,Build Complete,17,41,Delayed
+1154,143,6,Testing Complete,21,16,Delayed
+1155,143,7,Pilot Launch,24,57,Critical Delay
+1156,144,1,Business Case Approved,4,-8,Completed
+1157,144,2,Planning Completed,9,65,Critical Delay
+1158,144,3,Vendor Selection,13,30,Delayed
+1159,144,4,Solution Design,18,59,Critical Delay
+1160,144,5,Build Complete,22,79,Critical Delay
+1161,144,6,Testing Complete,26,51,Critical Delay
+1162,144,7,Pilot Launch,31,57,Critical Delay
+1163,144,8,Full Deployment,35,15,Slight Delay
+1164,145,1,Business Case Approved,2,5,Slight Delay
+1165,145,2,Planning Completed,5,16,Delayed
+1166,145,3,Vendor Selection,7,8,Slight Delay
+1167,145,4,Solution Design,10,3,Slight Delay
+1168,145,5,Build Complete,12,14,Slight Delay
+1169,145,6,Testing Complete,15,16,Delayed
+1170,145,7,Pilot Launch,17,17,Delayed
+1171,146,1,Business Case Approved,2,12,Slight Delay
+1172,146,2,Planning Completed,5,9,Slight Delay
+1173,146,3,Vendor Selection,7,6,Slight Delay
+1174,146,4,Solution Design,9,4,Slight Delay
+1175,146,5,Build Complete,11,-3,Completed
+1176,146,6,Testing Complete,14,1,Slight Delay
+1177,146,7,Pilot Launch,16,8,Slight Delay
+1178,147,1,Business Case Approved,2,16,Delayed
+1179,147,2,Planning Completed,4,-1,Completed
+1180,147,3,Vendor Selection,5,11,Slight Delay
+1181,147,4,Solution Design,7,-3,Completed
+1182,147,5,Build Complete,9,11,Slight Delay
+1183,147,6,Testing Complete,11,3,Slight Delay
+1184,147,7,Pilot Launch,13,6,Slight Delay
+1185,147,8,Full Deployment,14,12,Slight Delay
+1186,147,9,Benefits Review,16,5,Slight Delay
+1187,147,10,Project Closure,18,15,Slight Delay
+1188,148,1,Business Case Approved,3,44,Delayed
+1189,148,2,Planning Completed,6,25,Delayed
+1190,148,3,Vendor Selection,8,6,Slight Delay
+1191,148,4,Solution Design,11,32,Delayed
+1192,148,5,Build Complete,14,12,Slight Delay
+1193,148,6,Testing Complete,16,19,Delayed
+1194,148,7,Pilot Launch,19,-3,Completed
+1195,148,8,Full Deployment,22,-4,Completed
+1196,149,1,Business Case Approved,2,-3,Completed
+1197,149,2,Planning Completed,3,9,Slight Delay
+1198,149,3,Vendor Selection,4,7,Slight Delay
+1199,149,4,Solution Design,6,5,Slight Delay
+1200,149,5,Build Complete,8,6,Slight Delay
+1201,149,6,Testing Complete,9,3,Slight Delay
+1202,149,7,Pilot Launch,10,-5,Completed
+1203,149,8,Full Deployment,12,0,Completed
+1204,150,1,Business Case Approved,2,17,Delayed
+1205,150,2,Planning Completed,4,0,Completed
+1206,150,3,Vendor Selection,6,7,Slight Delay
+1207,150,4,Solution Design,8,3,Slight Delay
+1208,150,5,Build Complete,9,-2,Completed
+1209,150,6,Testing Complete,11,-3,Completed
+1210,150,7,Pilot Launch,13,4,Slight Delay
+1211,150,8,Full Deployment,15,-3,Completed
+1212,151,1,Business Case Approved,4,9,Slight Delay
+1213,151,2,Planning Completed,7,1,Slight Delay
+1214,151,3,Vendor Selection,11,20,Delayed
+1215,151,4,Solution Design,15,-10,Completed
+1216,151,5,Build Complete,18,6,Slight Delay
+1217,151,6,Testing Complete,22,14,Slight Delay
+1218,152,1,Business Case Approved,2,24,Delayed
+1219,152,2,Planning Completed,4,38,Delayed
+1220,152,3,Vendor Selection,6,8,Slight Delay
+1221,152,4,Solution Design,8,14,Slight Delay
+1222,152,5,Build Complete,10,13,Slight Delay
+1223,152,6,Testing Complete,12,38,Delayed
+1224,152,7,Pilot Launch,14,42,Delayed
+1225,152,8,Full Deployment,16,42,Delayed
+1226,152,9,Benefits Review,18,31,Delayed
+1227,152,10,Project Closure,20,17,Delayed
+1228,153,1,Business Case Approved,2,19,Delayed
+1229,153,2,Planning Completed,4,2,Slight Delay
+1230,153,3,Vendor Selection,6,3,Slight Delay
+1231,153,4,Solution Design,8,17,Delayed
+1232,153,5,Build Complete,11,4,Slight Delay
+1233,153,6,Testing Complete,13,0,Completed
+1234,153,7,Pilot Launch,15,9,Slight Delay
+1235,153,8,Full Deployment,17,3,Slight Delay
+1236,154,1,Business Case Approved,2,17,Delayed
+1237,154,2,Planning Completed,3,2,Slight Delay
+1238,154,3,Vendor Selection,4,8,Slight Delay
+1239,154,4,Solution Design,6,19,Delayed
+1240,154,5,Build Complete,8,13,Slight Delay
+1241,154,6,Testing Complete,9,0,Completed
+1242,154,7,Pilot Launch,10,9,Slight Delay
+1243,154,8,Full Deployment,12,10,Slight Delay
+1244,154,9,Benefits Review,14,11,Slight Delay
+1245,154,10,Project Closure,15,-5,Completed
+1246,155,1,Business Case Approved,1,7,Slight Delay
+1247,155,2,Planning Completed,3,-2,Completed
+1248,155,3,Vendor Selection,4,-1,Completed
+1249,155,4,Solution Design,5,-1,Completed
+1250,155,5,Build Complete,6,-3,Completed
+1251,155,6,Testing Complete,8,-3,Completed
+1252,155,7,Pilot Launch,9,0,Completed
+1253,156,1,Business Case Approved,1,-5,Completed
+1254,156,2,Planning Completed,1,-1,Completed
+1255,156,3,Vendor Selection,2,-5,Completed
+1256,156,4,Solution Design,3,3,Slight Delay
+1257,156,5,Build Complete,4,-2,Completed
+1258,156,6,Testing Complete,4,6,Slight Delay
+1259,156,7,Pilot Launch,5,3,Slight Delay
+1260,156,8,Full Deployment,6,6,Slight Delay
+1261,156,9,Benefits Review,6,4,Slight Delay
+1262,156,10,Project Closure,7,1,Slight Delay
+1263,157,1,Business Case Approved,2,6,Slight Delay
+1264,157,2,Planning Completed,3,18,Delayed
+1265,157,3,Vendor Selection,5,19,Delayed
+1266,157,4,Solution Design,7,9,Slight Delay
+1267,157,5,Build Complete,8,11,Slight Delay
+1268,157,6,Testing Complete,10,1,Slight Delay
+1269,157,7,Pilot Launch,12,15,Slight Delay
+1270,157,8,Full Deployment,14,11,Slight Delay
+1271,157,9,Benefits Review,15,17,Delayed
+1272,157,10,Project Closure,17,1,Slight Delay
+1273,158,1,Business Case Approved,2,6,Slight Delay
+1274,158,2,Planning Completed,4,-1,Completed
+1275,158,3,Vendor Selection,6,-1,Completed
+1276,158,4,Solution Design,8,9,Slight Delay
+1277,158,5,Build Complete,10,2,Slight Delay
+1278,158,6,Testing Complete,12,-3,Completed
+1279,158,7,Pilot Launch,14,5,Slight Delay
+1280,158,8,Full Deployment,16,11,Slight Delay
+1281,158,9,Benefits Review,18,2,Slight Delay
+1282,159,1,Business Case Approved,2,32,Delayed
+1283,159,2,Planning Completed,4,18,Delayed
+1284,159,3,Vendor Selection,5,41,Delayed
+1285,159,4,Solution Design,7,13,Slight Delay
+1286,159,5,Build Complete,9,-3,Completed
+1287,159,6,Testing Complete,11,-9,Completed
+1288,159,7,Pilot Launch,13,41,Delayed
+1289,159,8,Full Deployment,14,42,Delayed
+1290,159,9,Benefits Review,16,30,Delayed
+1291,159,10,Project Closure,18,-5,Completed
+1292,160,1,Business Case Approved,5,-6,Completed
+1293,160,2,Planning Completed,9,-5,Completed
+1294,160,3,Vendor Selection,14,14,Slight Delay
+1295,160,4,Solution Design,18,47,Critical Delay
+1296,160,5,Build Complete,23,-4,Completed
+1297,160,6,Testing Complete,27,88,Critical Delay
+1298,160,7,Pilot Launch,32,35,Delayed
+1299,161,1,Business Case Approved,3,18,Delayed
+1300,161,2,Planning Completed,6,33,Delayed
+1301,161,3,Vendor Selection,9,7,Slight Delay
+1302,161,4,Solution Design,13,-8,Completed
+1303,161,5,Build Complete,16,-8,Completed
+1304,161,6,Testing Complete,19,36,Delayed
+1305,161,7,Pilot Launch,22,-4,Completed
+1306,162,1,Business Case Approved,1,4,Slight Delay
+1307,162,2,Planning Completed,3,14,Slight Delay
+1308,162,3,Vendor Selection,4,-4,Completed
+1309,162,4,Solution Design,5,17,Delayed
+1310,162,5,Build Complete,7,12,Slight Delay
+1311,162,6,Testing Complete,8,6,Slight Delay
+1312,162,7,Pilot Launch,9,0,Completed
+1313,162,8,Full Deployment,11,19,Delayed
+1314,162,9,Benefits Review,12,2,Slight Delay
+1315,163,1,Business Case Approved,2,4,Slight Delay
+1316,163,2,Planning Completed,4,0,Completed
+1317,163,3,Vendor Selection,6,5,Slight Delay
+1318,163,4,Solution Design,8,-2,Completed
+1319,163,5,Build Complete,10,-5,Completed
+1320,163,6,Testing Complete,12,2,Slight Delay
+1321,163,7,Pilot Launch,14,-3,Completed
+1322,163,8,Full Deployment,16,5,Slight Delay
+1323,164,1,Business Case Approved,2,-2,Completed
+1324,164,2,Planning Completed,4,-10,Completed
+1325,164,3,Vendor Selection,5,-4,Completed
+1326,164,4,Solution Design,7,17,Delayed
+1327,164,5,Build Complete,9,5,Slight Delay
+1328,164,6,Testing Complete,11,16,Delayed
+1329,164,7,Pilot Launch,13,-9,Completed
+1330,164,8,Full Deployment,14,8,Slight Delay
+1331,164,9,Benefits Review,16,12,Slight Delay
+1332,164,10,Project Closure,18,13,Slight Delay
+1333,165,1,Business Case Approved,2,14,Slight Delay
+1334,165,2,Planning Completed,4,6,Slight Delay
+1335,165,3,Vendor Selection,6,16,Delayed
+1336,165,4,Solution Design,8,8,Slight Delay
+1337,165,5,Build Complete,10,1,Slight Delay
+1338,165,6,Testing Complete,12,0,Completed
+1339,165,7,Pilot Launch,14,3,Slight Delay
+1340,165,8,Full Deployment,16,9,Slight Delay
+1341,166,1,Business Case Approved,1,8,Slight Delay
+1342,166,2,Planning Completed,2,2,Slight Delay
+1343,166,3,Vendor Selection,3,7,Slight Delay
+1344,166,4,Solution Design,4,5,Slight Delay
+1345,166,5,Build Complete,5,0,Completed
+1346,166,6,Testing Complete,6,-2,Completed
+1347,166,7,Pilot Launch,7,6,Slight Delay
+1348,167,1,Business Case Approved,3,1,Slight Delay
+1349,167,2,Planning Completed,5,18,Delayed
+1350,167,3,Vendor Selection,8,7,Slight Delay
+1351,167,4,Solution Design,10,-4,Completed
+1352,167,5,Build Complete,13,7,Slight Delay
+1353,167,6,Testing Complete,15,6,Slight Delay
+1354,167,7,Pilot Launch,18,16,Delayed
+1355,168,1,Business Case Approved,3,0,Completed
+1356,168,2,Planning Completed,5,-2,Completed
+1357,168,3,Vendor Selection,8,23,Delayed
+1358,168,4,Solution Design,11,-8,Completed
+1359,168,5,Build Complete,13,7,Slight Delay
+1360,168,6,Testing Complete,16,-3,Completed
+1361,168,7,Pilot Launch,19,-9,Completed
+1362,168,8,Full Deployment,21,40,Delayed
+1363,168,9,Benefits Review,24,-6,Completed
+1364,169,1,Business Case Approved,2,8,Slight Delay
+1365,169,2,Planning Completed,4,-3,Completed
+1366,169,3,Vendor Selection,6,7,Slight Delay
+1367,169,4,Solution Design,8,-5,Completed
+1368,169,5,Build Complete,10,-3,Completed
+1369,169,6,Testing Complete,12,-4,Completed
+1370,170,1,Business Case Approved,2,10,Slight Delay
+1371,170,2,Planning Completed,4,6,Slight Delay
+1372,170,3,Vendor Selection,6,1,Slight Delay
+1373,170,4,Solution Design,8,-3,Completed
+1374,170,5,Build Complete,10,9,Slight Delay
+1375,170,6,Testing Complete,12,0,Completed
+1376,170,7,Pilot Launch,14,9,Slight Delay
+1377,170,8,Full Deployment,16,12,Slight Delay
+1378,170,9,Benefits Review,18,16,Delayed
+1379,171,1,Business Case Approved,2,-5,Completed
+1380,171,2,Planning Completed,4,2,Slight Delay
+1381,171,3,Vendor Selection,7,16,Delayed
+1382,171,4,Solution Design,9,8,Slight Delay
+1383,171,5,Build Complete,11,10,Slight Delay
+1384,171,6,Testing Complete,14,6,Slight Delay
+1385,171,7,Pilot Launch,16,-1,Completed
+1386,171,8,Full Deployment,18,17,Delayed
+1387,172,1,Business Case Approved,3,44,Delayed
+1388,172,2,Planning Completed,5,37,Delayed
+1389,172,3,Vendor Selection,8,6,Slight Delay
+1390,172,4,Solution Design,10,3,Slight Delay
+1391,172,5,Build Complete,13,3,Slight Delay
+1392,172,6,Testing Complete,15,40,Delayed
+1393,172,7,Pilot Launch,18,20,Delayed
+1394,172,8,Full Deployment,20,14,Slight Delay
+1395,172,9,Benefits Review,23,43,Delayed
+1396,173,1,Business Case Approved,2,17,Delayed
+1397,173,2,Planning Completed,3,19,Delayed
+1398,173,3,Vendor Selection,5,-4,Completed
+1399,173,4,Solution Design,6,4,Slight Delay
+1400,173,5,Build Complete,8,13,Slight Delay
+1401,173,6,Testing Complete,9,15,Slight Delay
+1402,173,7,Pilot Launch,11,-2,Completed
+1403,173,8,Full Deployment,12,2,Slight Delay
+1404,173,9,Benefits Review,14,8,Slight Delay
+1405,174,1,Business Case Approved,3,-4,Completed
+1406,174,2,Planning Completed,5,23,Delayed
+1407,174,3,Vendor Selection,8,6,Slight Delay
+1408,174,4,Solution Design,10,1,Slight Delay
+1409,174,5,Build Complete,13,18,Delayed
+1410,174,6,Testing Complete,15,12,Slight Delay
+1411,174,7,Pilot Launch,18,24,Delayed
+1412,174,8,Full Deployment,20,7,Slight Delay
+1413,174,9,Benefits Review,23,35,Delayed
+1414,175,1,Business Case Approved,4,76,Critical Delay
+1415,175,2,Planning Completed,8,-8,Completed
+1416,175,3,Vendor Selection,12,63,Critical Delay
+1417,175,4,Solution Design,16,24,Delayed
+1418,175,5,Build Complete,20,28,Delayed
+1419,175,6,Testing Complete,24,-9,Completed
+1420,176,1,Business Case Approved,1,-3,Completed
+1421,176,2,Planning Completed,3,4,Slight Delay
+1422,176,3,Vendor Selection,4,5,Slight Delay
+1423,176,4,Solution Design,5,7,Slight Delay
+1424,176,5,Build Complete,7,5,Slight Delay
+1425,176,6,Testing Complete,8,-1,Completed
+1426,176,7,Pilot Launch,9,6,Slight Delay
+1427,176,8,Full Deployment,11,7,Slight Delay
+1428,176,9,Benefits Review,12,-1,Completed
+1429,177,1,Business Case Approved,3,17,Delayed
+1430,177,2,Planning Completed,6,-2,Completed
+1431,177,3,Vendor Selection,8,9,Slight Delay
+1432,177,4,Solution Design,11,0,Completed
+1433,177,5,Build Complete,14,-2,Completed
+1434,177,6,Testing Complete,17,14,Slight Delay
+1435,178,1,Business Case Approved,2,11,Slight Delay
+1436,178,2,Planning Completed,4,12,Slight Delay
+1437,178,3,Vendor Selection,6,-4,Completed
+1438,178,4,Solution Design,9,-1,Completed
+1439,178,5,Build Complete,11,14,Slight Delay
+1440,178,6,Testing Complete,13,7,Slight Delay
+1441,179,1,Business Case Approved,6,89,Critical Delay
+1442,179,2,Planning Completed,12,16,Delayed
+1443,179,3,Vendor Selection,18,-10,Completed
+1444,179,4,Solution Design,23,82,Critical Delay
+1445,179,5,Build Complete,29,-9,Completed
+1446,179,6,Testing Complete,35,45,Delayed
+1447,180,1,Business Case Approved,2,21,Delayed
+1448,180,2,Planning Completed,5,22,Delayed
+1449,180,3,Vendor Selection,7,11,Slight Delay
+1450,180,4,Solution Design,10,-4,Completed
+1451,180,5,Build Complete,12,21,Delayed
+1452,180,6,Testing Complete,14,39,Delayed
+1453,180,7,Pilot Launch,17,-5,Completed
+1454,180,8,Full Deployment,19,38,Delayed
+1455,180,9,Benefits Review,22,12,Slight Delay
+1456,180,10,Project Closure,24,19,Delayed
+1457,181,1,Business Case Approved,3,24,Delayed
+1458,181,2,Planning Completed,7,0,Completed
+1459,181,3,Vendor Selection,10,5,Slight Delay
+1460,181,4,Solution Design,13,29,Delayed
+1461,181,5,Build Complete,17,-8,Completed
+1462,181,6,Testing Complete,20,14,Slight Delay
+1463,182,1,Business Case Approved,2,-3,Completed
+1464,182,2,Planning Completed,4,6,Slight Delay
+1465,182,3,Vendor Selection,7,8,Slight Delay
+1466,182,4,Solution Design,9,26,Delayed
+1467,182,5,Build Complete,11,43,Delayed
+1468,182,6,Testing Complete,14,35,Delayed
+1469,182,7,Pilot Launch,16,0,Completed
+1470,182,8,Full Deployment,18,-10,Completed
+1471,183,1,Business Case Approved,2,9,Slight Delay
+1472,183,2,Planning Completed,4,-2,Completed
+1473,183,3,Vendor Selection,6,0,Completed
+1474,183,4,Solution Design,9,16,Delayed
+1475,183,5,Build Complete,11,16,Delayed
+1476,183,6,Testing Complete,13,15,Slight Delay
+1477,184,1,Business Case Approved,3,24,Delayed
+1478,184,2,Planning Completed,6,23,Delayed
+1479,184,3,Vendor Selection,9,0,Completed
+1480,184,4,Solution Design,13,20,Delayed
+1481,184,5,Build Complete,16,18,Delayed
+1482,184,6,Testing Complete,19,11,Slight Delay
+1483,184,7,Pilot Launch,22,31,Delayed
+1484,185,1,Business Case Approved,2,8,Slight Delay
+1485,185,2,Planning Completed,4,13,Slight Delay
+1486,185,3,Vendor Selection,6,14,Slight Delay
+1487,185,4,Solution Design,8,9,Slight Delay
+1488,185,5,Build Complete,10,1,Slight Delay
+1489,185,6,Testing Complete,12,13,Slight Delay
+1490,185,7,Pilot Launch,14,12,Slight Delay
+1491,185,8,Full Deployment,16,19,Delayed
+1492,185,9,Benefits Review,18,-2,Completed
+1493,186,1,Business Case Approved,4,82,Critical Delay
+1494,186,2,Planning Completed,8,41,Delayed
+1495,186,3,Vendor Selection,12,84,Critical Delay
+1496,186,4,Solution Design,16,-9,Completed
+1497,186,5,Build Complete,21,-7,Completed
+1498,186,6,Testing Complete,25,69,Critical Delay
+1499,186,7,Pilot Launch,29,25,Delayed
+1500,186,8,Full Deployment,33,42,Delayed
+1501,187,1,Business Case Approved,1,1,Slight Delay
+1502,187,2,Planning Completed,2,9,Slight Delay
+1503,187,3,Vendor Selection,3,-4,Completed
+1504,187,4,Solution Design,4,6,Slight Delay
+1505,187,5,Build Complete,6,8,Slight Delay
+1506,187,6,Testing Complete,7,4,Slight Delay
+1507,187,7,Pilot Launch,8,0,Completed
+1508,187,8,Full Deployment,9,-3,Completed
+1509,188,1,Business Case Approved,1,6,Slight Delay
+1510,188,2,Planning Completed,3,-2,Completed
+1511,188,3,Vendor Selection,4,3,Slight Delay
+1512,188,4,Solution Design,6,19,Delayed
+1513,188,5,Build Complete,7,1,Slight Delay
+1514,188,6,Testing Complete,9,-1,Completed
+1515,188,7,Pilot Launch,10,12,Slight Delay
+1516,188,8,Full Deployment,12,-1,Completed
+1517,188,9,Benefits Review,13,17,Delayed
+1518,189,1,Business Case Approved,2,44,Delayed
+1519,189,2,Planning Completed,5,40,Delayed
+1520,189,3,Vendor Selection,7,3,Slight Delay
+1521,189,4,Solution Design,10,1,Slight Delay
+1522,189,5,Build Complete,12,8,Slight Delay
+1523,189,6,Testing Complete,14,15,Slight Delay
+1524,189,7,Pilot Launch,17,38,Delayed
+1525,189,8,Full Deployment,19,30,Delayed
+1526,189,9,Benefits Review,22,25,Delayed
+1527,189,10,Project Closure,24,38,Delayed
+1528,190,1,Business Case Approved,4,27,Delayed
+1529,190,2,Planning Completed,7,31,Delayed
+1530,190,3,Vendor Selection,11,41,Delayed
+1531,190,4,Solution Design,15,-2,Completed
+1532,190,5,Build Complete,18,64,Critical Delay
+1533,190,6,Testing Complete,22,55,Critical Delay
+1534,190,7,Pilot Launch,26,63,Critical Delay
+1535,190,8,Full Deployment,29,43,Delayed
+1536,190,9,Benefits Review,33,68,Critical Delay
+1537,191,1,Business Case Approved,2,9,Slight Delay
+1538,191,2,Planning Completed,3,6,Slight Delay
+1539,191,3,Vendor Selection,5,-3,Completed
+1540,191,4,Solution Design,7,14,Slight Delay
+1541,191,5,Build Complete,8,17,Delayed
+1542,191,6,Testing Complete,10,12,Slight Delay
+1543,191,7,Pilot Launch,12,16,Delayed
+1544,191,8,Full Deployment,14,16,Delayed
+1545,191,9,Benefits Review,15,14,Slight Delay
+1546,191,10,Project Closure,17,7,Slight Delay
+1547,192,1,Business Case Approved,2,-5,Completed
+1548,192,2,Planning Completed,4,-2,Completed
+1549,192,3,Vendor Selection,6,1,Slight Delay
+1550,192,4,Solution Design,7,6,Slight Delay
+1551,192,5,Build Complete,9,1,Slight Delay
+1552,192,6,Testing Complete,11,-5,Completed
+1553,193,1,Business Case Approved,2,19,Delayed
+1554,193,2,Planning Completed,3,19,Delayed
+1555,193,3,Vendor Selection,5,4,Slight Delay
+1556,193,4,Solution Design,7,15,Slight Delay
+1557,193,5,Build Complete,9,12,Slight Delay
+1558,193,6,Testing Complete,10,18,Delayed
+1559,193,7,Pilot Launch,12,17,Delayed
+1560,194,1,Business Case Approved,3,11,Slight Delay
+1561,194,2,Planning Completed,5,24,Delayed
+1562,194,3,Vendor Selection,8,7,Slight Delay
+1563,194,4,Solution Design,11,9,Slight Delay
+1564,194,5,Build Complete,13,23,Delayed
+1565,194,6,Testing Complete,16,21,Delayed
+1566,194,7,Pilot Launch,19,21,Delayed
+1567,194,8,Full Deployment,21,11,Slight Delay
+1568,194,9,Benefits Review,24,12,Slight Delay
+1569,195,1,Business Case Approved,2,4,Slight Delay
+1570,195,2,Planning Completed,4,3,Slight Delay
+1571,195,3,Vendor Selection,6,9,Slight Delay
+1572,195,4,Solution Design,8,2,Slight Delay
+1573,195,5,Build Complete,10,2,Slight Delay
+1574,195,6,Testing Complete,12,-4,Completed
+1575,196,1,Business Case Approved,2,3,Slight Delay
+1576,196,2,Planning Completed,4,4,Slight Delay
+1577,196,3,Vendor Selection,6,4,Slight Delay
+1578,196,4,Solution Design,9,4,Slight Delay
+1579,196,5,Build Complete,11,14,Slight Delay
+1580,196,6,Testing Complete,13,-2,Completed
+1581,197,1,Business Case Approved,4,6,Slight Delay
+1582,197,2,Planning Completed,9,20,Delayed
+1583,197,3,Vendor Selection,13,58,Critical Delay
+1584,197,4,Solution Design,17,-6,Completed
+1585,197,5,Build Complete,21,23,Delayed
+1586,197,6,Testing Complete,26,-8,Completed
+1587,197,7,Pilot Launch,30,85,Critical Delay
+1588,198,1,Business Case Approved,2,1,Slight Delay
+1589,198,2,Planning Completed,4,-1,Completed
+1590,198,3,Vendor Selection,6,-3,Completed
+1591,198,4,Solution Design,8,6,Slight Delay
+1592,198,5,Build Complete,10,13,Slight Delay
+1593,198,6,Testing Complete,12,9,Slight Delay
+1594,198,7,Pilot Launch,14,17,Delayed
+1595,198,8,Full Deployment,16,3,Slight Delay
+1596,198,9,Benefits Review,18,1,Slight Delay
+1597,199,1,Business Case Approved,2,-2,Completed
+1598,199,2,Planning Completed,3,9,Slight Delay
+1599,199,3,Vendor Selection,4,-3,Completed
+1600,199,4,Solution Design,6,2,Slight Delay
+1601,199,5,Build Complete,8,2,Slight Delay
+1602,199,6,Testing Complete,9,-5,Completed
+1603,199,7,Pilot Launch,10,2,Slight Delay
+1604,199,8,Full Deployment,12,1,Slight Delay
+1605,200,1,Business Case Approved,3,-3,Completed
+1606,200,2,Planning Completed,5,-8,Completed
+1607,200,3,Vendor Selection,8,-10,Completed
+1608,200,4,Solution Design,11,16,Delayed
+1609,200,5,Build Complete,14,-6,Completed
+1610,200,6,Testing Complete,16,42,Delayed
+1611,200,7,Pilot Launch,19,3,Slight Delay
+1612,201,1,Business Case Approved,2,27,Delayed
+1613,201,2,Planning Completed,4,17,Delayed
+1614,201,3,Vendor Selection,7,38,Delayed
+1615,201,4,Solution Design,9,-4,Completed
+1616,201,5,Build Complete,11,2,Slight Delay
+1617,201,6,Testing Complete,13,3,Slight Delay
+1618,201,7,Pilot Launch,16,-3,Completed
+1619,201,8,Full Deployment,18,6,Slight Delay
+1620,201,9,Benefits Review,20,7,Slight Delay
+1621,202,1,Business Case Approved,2,2,Slight Delay
+1622,202,2,Planning Completed,3,16,Delayed
+1623,202,3,Vendor Selection,5,14,Slight Delay
+1624,202,4,Solution Design,6,17,Delayed
+1625,202,5,Build Complete,8,-3,Completed
+1626,202,6,Testing Complete,9,19,Delayed
+1627,202,7,Pilot Launch,11,10,Slight Delay
+1628,202,8,Full Deployment,12,19,Delayed
+1629,202,9,Benefits Review,14,3,Slight Delay
+1630,203,1,Business Case Approved,1,9,Slight Delay
+1631,203,2,Planning Completed,3,-4,Completed
+1632,203,3,Vendor Selection,4,5,Slight Delay
+1633,203,4,Solution Design,5,-2,Completed
+1634,203,5,Build Complete,6,18,Delayed
+1635,203,6,Testing Complete,8,2,Slight Delay
+1636,203,7,Pilot Launch,9,0,Completed
+1637,203,8,Full Deployment,10,8,Slight Delay
+1638,203,9,Benefits Review,12,5,Slight Delay
+1639,203,10,Project Closure,13,-3,Completed
+1640,204,1,Business Case Approved,2,36,Delayed
+1641,204,2,Planning Completed,5,30,Delayed
+1642,204,3,Vendor Selection,7,23,Delayed
+1643,204,4,Solution Design,9,12,Slight Delay
+1644,204,5,Build Complete,12,19,Delayed
+1645,204,6,Testing Complete,14,18,Delayed
+1646,204,7,Pilot Launch,16,-1,Completed
+1647,204,8,Full Deployment,18,-6,Completed
+1648,204,9,Benefits Review,21,3,Slight Delay
+1649,204,10,Project Closure,23,14,Slight Delay
+1650,205,1,Business Case Approved,3,-3,Completed
+1651,205,2,Planning Completed,5,16,Delayed
+1652,205,3,Vendor Selection,8,4,Slight Delay
+1653,205,4,Solution Design,11,9,Slight Delay
+1654,205,5,Build Complete,13,8,Slight Delay
+1655,205,6,Testing Complete,16,13,Slight Delay
+1656,206,1,Business Case Approved,2,6,Slight Delay
+1657,206,2,Planning Completed,4,36,Delayed
+1658,206,3,Vendor Selection,6,10,Slight Delay
+1659,206,4,Solution Design,8,35,Delayed
+1660,206,5,Build Complete,11,12,Slight Delay
+1661,206,6,Testing Complete,13,-4,Completed
+1662,206,7,Pilot Launch,15,31,Delayed
+1663,206,8,Full Deployment,17,-9,Completed
+1664,206,9,Benefits Review,19,32,Delayed
+1665,207,1,Business Case Approved,2,0,Completed
+1666,207,2,Planning Completed,5,10,Slight Delay
+1667,207,3,Vendor Selection,7,18,Delayed
+1668,207,4,Solution Design,9,5,Slight Delay
+1669,207,5,Build Complete,12,-2,Completed
+1670,207,6,Testing Complete,14,0,Completed
+1671,208,1,Business Case Approved,1,13,Slight Delay
+1672,208,2,Planning Completed,2,-3,Completed
+1673,208,3,Vendor Selection,4,4,Slight Delay
+1674,208,4,Solution Design,5,1,Slight Delay
+1675,208,5,Build Complete,6,-1,Completed
+1676,208,6,Testing Complete,7,16,Delayed
+1677,208,7,Pilot Launch,8,10,Slight Delay
+1678,208,8,Full Deployment,10,-1,Completed
+1679,208,9,Benefits Review,11,11,Slight Delay
+1680,208,10,Project Closure,12,5,Slight Delay
+1681,209,1,Business Case Approved,6,34,Delayed
+1682,209,2,Planning Completed,12,8,Slight Delay
+1683,209,3,Vendor Selection,18,14,Slight Delay
+1684,209,4,Solution Design,23,77,Critical Delay
+1685,209,5,Build Complete,29,61,Critical Delay
+1686,209,6,Testing Complete,35,3,Slight Delay
+1687,210,1,Business Case Approved,2,9,Slight Delay
+1688,210,2,Planning Completed,3,16,Delayed
+1689,210,3,Vendor Selection,4,13,Slight Delay
+1690,210,4,Solution Design,6,3,Slight Delay
+1691,210,5,Build Complete,8,8,Slight Delay
+1692,210,6,Testing Complete,9,8,Slight Delay
+1693,210,7,Pilot Launch,10,12,Slight Delay
+1694,210,8,Full Deployment,12,1,Slight Delay
+1695,210,9,Benefits Review,14,3,Slight Delay
+1696,210,10,Project Closure,15,1,Slight Delay
+1697,211,1,Business Case Approved,3,-1,Completed
+1698,211,2,Planning Completed,5,-5,Completed
+1699,211,3,Vendor Selection,8,18,Delayed
+1700,211,4,Solution Design,10,-4,Completed
+1701,211,5,Build Complete,13,17,Delayed
+1702,211,6,Testing Complete,15,-5,Completed
+1703,211,7,Pilot Launch,18,14,Slight Delay
+1704,212,1,Business Case Approved,2,7,Slight Delay
+1705,212,2,Planning Completed,4,2,Slight Delay
+1706,212,3,Vendor Selection,6,7,Slight Delay
+1707,212,4,Solution Design,9,6,Slight Delay
+1708,212,5,Build Complete,11,8,Slight Delay
+1709,212,6,Testing Complete,13,4,Slight Delay
+1710,212,7,Pilot Launch,15,8,Slight Delay
+1711,213,1,Business Case Approved,1,1,Slight Delay
+1712,213,2,Planning Completed,2,0,Completed
+1713,213,3,Vendor Selection,2,-4,Completed
+1714,213,4,Solution Design,3,0,Completed
+1715,213,5,Build Complete,4,-4,Completed
+1716,213,6,Testing Complete,5,-3,Completed
+1717,213,7,Pilot Launch,6,9,Slight Delay
+1718,213,8,Full Deployment,6,-4,Completed
+1719,213,9,Benefits Review,7,2,Slight Delay
+1720,213,10,Project Closure,8,7,Slight Delay
+1721,214,1,Business Case Approved,2,-2,Completed
+1722,214,2,Planning Completed,5,-2,Completed
+1723,214,3,Vendor Selection,7,10,Slight Delay
+1724,214,4,Solution Design,9,20,Delayed
+1725,214,5,Build Complete,12,42,Delayed
+1726,214,6,Testing Complete,14,1,Slight Delay
+1727,214,7,Pilot Launch,16,-1,Completed
+1728,214,8,Full Deployment,18,3,Slight Delay
+1729,214,9,Benefits Review,21,38,Delayed
+1730,214,10,Project Closure,23,-9,Completed
+1731,215,1,Business Case Approved,2,-3,Completed
+1732,215,2,Planning Completed,4,-2,Completed
+1733,215,3,Vendor Selection,6,17,Delayed
+1734,215,4,Solution Design,9,-5,Completed
+1735,215,5,Build Complete,11,3,Slight Delay
+1736,215,6,Testing Complete,13,17,Delayed
+1737,215,7,Pilot Launch,15,10,Slight Delay
+1738,216,1,Business Case Approved,3,6,Slight Delay
+1739,216,2,Planning Completed,5,19,Delayed
+1740,216,3,Vendor Selection,8,5,Slight Delay
+1741,216,4,Solution Design,11,8,Slight Delay
+1742,216,5,Build Complete,13,8,Slight Delay
+1743,216,6,Testing Complete,16,11,Slight Delay
+1744,217,1,Business Case Approved,2,15,Slight Delay
+1745,217,2,Planning Completed,4,19,Delayed
+1746,217,3,Vendor Selection,6,-2,Completed
+1747,217,4,Solution Design,8,15,Slight Delay
+1748,217,5,Build Complete,10,15,Slight Delay
+1749,217,6,Testing Complete,12,13,Slight Delay
+1750,218,1,Business Case Approved,2,2,Slight Delay
+1751,218,2,Planning Completed,3,7,Slight Delay
+1752,218,3,Vendor Selection,5,-3,Completed
+1753,218,4,Solution Design,6,7,Slight Delay
+1754,218,5,Build Complete,8,8,Slight Delay
+1755,218,6,Testing Complete,9,5,Slight Delay
+1756,218,7,Pilot Launch,11,0,Completed
+1757,219,1,Business Case Approved,2,-4,Completed
+1758,219,2,Planning Completed,3,18,Delayed
+1759,219,3,Vendor Selection,5,3,Slight Delay
+1760,219,4,Solution Design,6,-4,Completed
+1761,219,5,Build Complete,8,14,Slight Delay
+1762,219,6,Testing Complete,10,11,Slight Delay
+1763,219,7,Pilot Launch,11,10,Slight Delay
+1764,219,8,Full Deployment,13,-4,Completed
+1765,220,1,Business Case Approved,1,10,Slight Delay
+1766,220,2,Planning Completed,3,14,Slight Delay
+1767,220,3,Vendor Selection,4,15,Slight Delay
+1768,220,4,Solution Design,6,0,Completed
+1769,220,5,Build Complete,7,0,Completed
+1770,220,6,Testing Complete,9,18,Delayed
+1771,220,7,Pilot Launch,10,8,Slight Delay
+1772,220,8,Full Deployment,12,5,Slight Delay
+1773,220,9,Benefits Review,13,2,Slight Delay
+1774,221,1,Business Case Approved,1,13,Slight Delay
+1775,221,2,Planning Completed,3,-5,Completed
+1776,221,3,Vendor Selection,4,8,Slight Delay
+1777,221,4,Solution Design,5,19,Delayed
+1778,221,5,Build Complete,7,2,Slight Delay
+1779,221,6,Testing Complete,8,2,Slight Delay
+1780,221,7,Pilot Launch,9,16,Delayed
+1781,221,8,Full Deployment,11,-4,Completed
+1782,221,9,Benefits Review,12,4,Slight Delay
+1783,222,1,Business Case Approved,2,14,Slight Delay
+1784,222,2,Planning Completed,4,-2,Completed
+1785,222,3,Vendor Selection,6,5,Slight Delay
+1786,222,4,Solution Design,8,-2,Completed
+1787,222,5,Build Complete,11,14,Slight Delay
+1788,222,6,Testing Complete,13,10,Slight Delay
+1789,222,7,Pilot Launch,15,7,Slight Delay
+1790,222,8,Full Deployment,17,4,Slight Delay
+1791,223,1,Business Case Approved,4,82,Critical Delay
+1792,223,2,Planning Completed,8,54,Critical Delay
+1793,223,3,Vendor Selection,12,21,Delayed
+1794,223,4,Solution Design,16,31,Delayed
+1795,223,5,Build Complete,20,62,Critical Delay
+1796,223,6,Testing Complete,24,61,Critical Delay
+1797,224,1,Business Case Approved,1,-1,Completed
+1798,224,2,Planning Completed,2,4,Slight Delay
+1799,224,3,Vendor Selection,2,4,Slight Delay
+1800,224,4,Solution Design,3,3,Slight Delay
+1801,224,5,Build Complete,4,-4,Completed
+1802,224,6,Testing Complete,4,2,Slight Delay
+1803,224,7,Pilot Launch,5,4,Slight Delay
+1804,224,8,Full Deployment,6,9,Slight Delay
+1805,225,1,Business Case Approved,2,8,Slight Delay
+1806,225,2,Planning Completed,5,20,Delayed
+1807,225,3,Vendor Selection,8,-1,Completed
+1808,225,4,Solution Design,10,-6,Completed
+1809,225,5,Build Complete,12,27,Delayed
+1810,225,6,Testing Complete,15,44,Delayed
+1811,225,7,Pilot Launch,18,36,Delayed
+1812,225,8,Full Deployment,20,22,Delayed
+1813,226,1,Business Case Approved,4,44,Delayed
+1814,226,2,Planning Completed,8,14,Slight Delay
+1815,226,3,Vendor Selection,12,5,Slight Delay
+1816,226,4,Solution Design,16,39,Delayed
+1817,226,5,Build Complete,20,31,Delayed
+1818,226,6,Testing Complete,24,31,Delayed
+1819,227,1,Business Case Approved,3,19,Delayed
+1820,227,2,Planning Completed,5,6,Slight Delay
+1821,227,3,Vendor Selection,8,8,Slight Delay
+1822,227,4,Solution Design,10,13,Slight Delay
+1823,227,5,Build Complete,13,11,Slight Delay
+1824,227,6,Testing Complete,15,-1,Completed
+1825,227,7,Pilot Launch,18,2,Slight Delay
+1826,228,1,Business Case Approved,3,42,Delayed
+1827,228,2,Planning Completed,5,29,Delayed
+1828,228,3,Vendor Selection,8,10,Slight Delay
+1829,228,4,Solution Design,11,30,Delayed
+1830,228,5,Build Complete,14,30,Delayed
+1831,228,6,Testing Complete,16,11,Slight Delay
+1832,228,7,Pilot Launch,19,12,Slight Delay
+1833,229,1,Business Case Approved,2,20,Delayed
+1834,229,2,Planning Completed,5,-2,Completed
+1835,229,3,Vendor Selection,7,29,Delayed
+1836,229,4,Solution Design,10,22,Delayed
+1837,229,5,Build Complete,12,17,Delayed
+1838,229,6,Testing Complete,14,29,Delayed
+1839,229,7,Pilot Launch,17,39,Delayed
+1840,229,8,Full Deployment,19,8,Slight Delay
+1841,229,9,Benefits Review,22,13,Slight Delay
+1842,229,10,Project Closure,24,0,Completed
+1843,230,1,Business Case Approved,2,12,Slight Delay
+1844,230,2,Planning Completed,5,8,Slight Delay
+1845,230,3,Vendor Selection,7,28,Delayed
+1846,230,4,Solution Design,9,12,Slight Delay
+1847,230,5,Build Complete,12,15,Slight Delay
+1848,230,6,Testing Complete,14,14,Slight Delay
+1849,230,7,Pilot Launch,16,4,Slight Delay
+1850,230,8,Full Deployment,19,-4,Completed
+1851,230,9,Benefits Review,21,35,Delayed
+1852,231,1,Business Case Approved,1,-1,Completed
+1853,231,2,Planning Completed,2,5,Slight Delay
+1854,231,3,Vendor Selection,3,-4,Completed
+1855,231,4,Solution Design,4,4,Slight Delay
+1856,231,5,Build Complete,5,5,Slight Delay
+1857,231,6,Testing Complete,6,4,Slight Delay
+1858,232,1,Business Case Approved,2,-5,Completed
+1859,232,2,Planning Completed,5,17,Delayed
+1860,232,3,Vendor Selection,7,3,Slight Delay
+1861,232,4,Solution Design,10,15,Slight Delay
+1862,232,5,Build Complete,12,-1,Completed
+1863,232,6,Testing Complete,15,-1,Completed
+1864,232,7,Pilot Launch,17,14,Slight Delay
+1865,233,1,Business Case Approved,2,16,Delayed
+1866,233,2,Planning Completed,4,13,Slight Delay
+1867,233,3,Vendor Selection,5,1,Slight Delay
+1868,233,4,Solution Design,7,17,Delayed
+1869,233,5,Build Complete,9,11,Slight Delay
+1870,233,6,Testing Complete,11,-1,Completed
+1871,233,7,Pilot Launch,13,-2,Completed
+1872,233,8,Full Deployment,14,16,Delayed
+1873,233,9,Benefits Review,16,1,Slight Delay
+1874,233,10,Project Closure,18,14,Slight Delay
+1875,234,1,Business Case Approved,2,2,Slight Delay
+1876,234,2,Planning Completed,5,2,Slight Delay
+1877,234,3,Vendor Selection,7,2,Slight Delay
+1878,234,4,Solution Design,9,11,Slight Delay
+1879,234,5,Build Complete,12,17,Delayed
+1880,234,6,Testing Complete,14,17,Delayed
+1881,235,1,Business Case Approved,3,1,Slight Delay
+1882,235,2,Planning Completed,5,42,Delayed
+1883,235,3,Vendor Selection,8,19,Delayed
+1884,235,4,Solution Design,11,20,Delayed
+1885,235,5,Build Complete,13,28,Delayed
+1886,235,6,Testing Complete,16,32,Delayed
+1887,235,7,Pilot Launch,19,42,Delayed
+1888,235,8,Full Deployment,21,22,Delayed
+1889,235,9,Benefits Review,24,23,Delayed
+1890,236,1,Business Case Approved,1,-2,Completed
+1891,236,2,Planning Completed,1,-1,Completed
+1892,236,3,Vendor Selection,2,4,Slight Delay
+1893,236,4,Solution Design,3,-5,Completed
+1894,236,5,Build Complete,3,-1,Completed
+1895,236,6,Testing Complete,4,5,Slight Delay
+1896,236,7,Pilot Launch,5,9,Slight Delay
+1897,236,8,Full Deployment,5,2,Slight Delay
+1898,236,9,Benefits Review,6,0,Completed
+1899,237,1,Business Case Approved,3,27,Delayed
+1900,237,2,Planning Completed,6,19,Delayed
+1901,237,3,Vendor Selection,9,-9,Completed
+1902,237,4,Solution Design,12,19,Delayed
+1903,237,5,Build Complete,15,12,Slight Delay
+1904,237,6,Testing Complete,18,28,Delayed
+1905,237,7,Pilot Launch,21,38,Delayed
+1906,237,8,Full Deployment,24,42,Delayed
+1907,238,1,Business Case Approved,2,4,Slight Delay
+1908,238,2,Planning Completed,3,6,Slight Delay
+1909,238,3,Vendor Selection,5,-1,Completed
+1910,238,4,Solution Design,6,18,Delayed
+1911,238,5,Build Complete,8,16,Delayed
+1912,238,6,Testing Complete,9,16,Delayed
+1913,238,7,Pilot Launch,11,3,Slight Delay
+1914,238,8,Full Deployment,12,3,Slight Delay
+1915,238,9,Benefits Review,14,16,Delayed
+1916,239,1,Business Case Approved,3,28,Delayed
+1917,239,2,Planning Completed,6,16,Delayed
+1918,239,3,Vendor Selection,9,14,Slight Delay
+1919,239,4,Solution Design,12,24,Delayed
+1920,239,5,Build Complete,14,34,Delayed
+1921,239,6,Testing Complete,17,8,Slight Delay
+1922,239,7,Pilot Launch,20,34,Delayed
+1923,239,8,Full Deployment,23,3,Slight Delay
+1924,240,1,Business Case Approved,3,40,Delayed
+1925,240,2,Planning Completed,6,42,Delayed
+1926,240,3,Vendor Selection,9,40,Delayed
+1927,240,4,Solution Design,12,7,Slight Delay
+1928,240,5,Build Complete,15,36,Delayed
+1929,240,6,Testing Complete,18,41,Delayed
+1930,240,7,Pilot Launch,21,43,Delayed
+1931,240,8,Full Deployment,24,-9,Completed
+1932,241,1,Business Case Approved,2,44,Delayed
+1933,241,2,Planning Completed,5,32,Delayed
+1934,241,3,Vendor Selection,7,2,Slight Delay
+1935,241,4,Solution Design,10,31,Delayed
+1936,241,5,Build Complete,12,-5,Completed
+1937,241,6,Testing Complete,15,16,Delayed
+1938,241,7,Pilot Launch,17,24,Delayed
+1939,241,8,Full Deployment,20,15,Slight Delay
+1940,241,9,Benefits Review,22,28,Delayed
+1941,242,1,Business Case Approved,2,10,Slight Delay
+1942,242,2,Planning Completed,4,11,Slight Delay
+1943,242,3,Vendor Selection,6,10,Slight Delay
+1944,242,4,Solution Design,8,2,Slight Delay
+1945,242,5,Build Complete,10,2,Slight Delay
+1946,242,6,Testing Complete,12,1,Slight Delay
+1947,242,7,Pilot Launch,14,6,Slight Delay
+1948,243,1,Business Case Approved,2,4,Slight Delay
+1949,243,2,Planning Completed,4,5,Slight Delay
+1950,243,3,Vendor Selection,6,2,Slight Delay
+1951,243,4,Solution Design,8,0,Completed
+1952,243,5,Build Complete,9,11,Slight Delay
+1953,243,6,Testing Complete,11,15,Slight Delay
+1954,243,7,Pilot Launch,13,2,Slight Delay
+1955,243,8,Full Deployment,15,16,Delayed
+1956,244,1,Business Case Approved,2,-1,Completed
+1957,244,2,Planning Completed,5,10,Slight Delay
+1958,244,3,Vendor Selection,8,-10,Completed
+1959,244,4,Solution Design,10,-8,Completed
+1960,244,5,Build Complete,12,8,Slight Delay
+1961,244,6,Testing Complete,15,14,Slight Delay
+1962,244,7,Pilot Launch,18,33,Delayed
+1963,244,8,Full Deployment,20,-3,Completed
+1964,245,1,Business Case Approved,1,0,Completed
+1965,245,2,Planning Completed,3,-2,Completed
+1966,245,3,Vendor Selection,4,12,Slight Delay
+1967,245,4,Solution Design,5,14,Slight Delay
+1968,245,5,Build Complete,6,10,Slight Delay
+1969,245,6,Testing Complete,8,-3,Completed
+1970,245,7,Pilot Launch,9,-3,Completed
+1971,245,8,Full Deployment,10,4,Slight Delay
+1972,245,9,Benefits Review,12,6,Slight Delay
+1973,245,10,Project Closure,13,19,Delayed
+1974,246,1,Business Case Approved,3,0,Completed
+1975,246,2,Planning Completed,5,42,Delayed
+1976,246,3,Vendor Selection,8,-2,Completed
+1977,246,4,Solution Design,11,-9,Completed
+1978,246,5,Build Complete,14,13,Slight Delay
+1979,246,6,Testing Complete,16,12,Slight Delay
+1980,246,7,Pilot Launch,19,24,Delayed
+1981,247,1,Business Case Approved,2,41,Delayed
+1982,247,2,Planning Completed,4,5,Slight Delay
+1983,247,3,Vendor Selection,6,43,Delayed
+1984,247,4,Solution Design,8,24,Delayed
+1985,247,5,Build Complete,10,-7,Completed
+1986,247,6,Testing Complete,12,41,Delayed
+1987,247,7,Pilot Launch,14,-3,Completed
+1988,247,8,Full Deployment,16,22,Delayed
+1989,247,9,Benefits Review,18,33,Delayed
+1990,247,10,Project Closure,20,3,Slight Delay
+1991,248,1,Business Case Approved,3,16,Delayed
+1992,248,2,Planning Completed,7,38,Delayed
+1993,248,3,Vendor Selection,10,2,Slight Delay
+1994,248,4,Solution Design,13,26,Delayed
+1995,248,5,Build Complete,16,14,Slight Delay
+1996,248,6,Testing Complete,20,-4,Completed
+1997,248,7,Pilot Launch,23,29,Delayed
+1998,249,1,Business Case Approved,2,21,Delayed
+1999,249,2,Planning Completed,4,-1,Completed
+2000,249,3,Vendor Selection,6,-2,Completed
+2001,249,4,Solution Design,8,13,Slight Delay
+2002,249,5,Build Complete,10,17,Delayed
+2003,249,6,Testing Complete,13,20,Delayed
+2004,249,7,Pilot Launch,15,3,Slight Delay
+2005,249,8,Full Deployment,17,17,Delayed
+2006,249,9,Benefits Review,19,6,Slight Delay
+2007,249,10,Project Closure,21,27,Delayed
+2008,250,1,Business Case Approved,2,11,Slight Delay
+2009,250,2,Planning Completed,4,-5,Completed
+2010,250,3,Vendor Selection,6,19,Delayed
+2011,250,4,Solution Design,8,-5,Completed
+2012,250,5,Build Complete,10,19,Delayed
+2013,250,6,Testing Complete,12,-5,Completed
+2014,250,7,Pilot Launch,14,7,Slight Delay
+2015,250,8,Full Deployment,16,-3,Completed
+2016,250,9,Benefits Review,18,-3,Completed
